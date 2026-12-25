@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>База знаний — Тесты Moodle</title>
+<style>
+  :root {
+    --bg: #eef1f6;
+    --card: #ffffff;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --border: #dfe3ea;
+    --green: #16a34a;
+    --green-bg: #e7f7ec;
+    --red: #dc2626;
+    --red-bg: #fdecec;
+    --blue: #2563eb;
+    --blue-bg: #e6efff;
+    --mark: #fef08a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 0 0 60px;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 16px; }
+
+  header.top {
+    background: #fff;
+    border-bottom: 1px solid var(--border);
+    padding: 16px 0;
+    margin-bottom: 18px;
+  }
+  header.top .wrap { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; }
+  h1 { font-size: 1.35rem; margin: 0; }
+  .sub { color: var(--muted); font-size: .88rem; }
+
+  .searchbox {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: var(--bg);
+    padding: 10px 0 12px;
+  }
+  #search {
+    width: 100%;
+    padding: 13px 16px;
+    font-size: 1.05rem;
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    outline: none;
+    background: #fff;
+  }
+  #search:focus { border-color: var(--blue); }
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0 4px;
+  }
+  #count { color: var(--muted); font-size: .88rem; }
+  .filter-btn {
+    font-size: .8rem;
+    padding: 4px 10px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--muted);
+    cursor: pointer;
+  }
+  .filter-btn.active { background: var(--blue); color: #fff; border-color: var(--blue); }
+
+  .que {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 14px 0;
+    box-shadow: 0 1px 2px rgba(0,0,0,.04);
+  }
+  .que.incorrect { border-left: 4px solid var(--red); }
+  .que.correct { border-left: 4px solid var(--green); }
+
+  .que .info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 6px;
+  }
+  .qno { font-weight: 700; font-size: .95rem; }
+  .badge {
+    font-size: .75rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .badge.ok { background: var(--green-bg); color: var(--green); }
+  .badge.bad { background: var(--red-bg); color: var(--red); }
+  .badge.type { background: var(--blue-bg); color: var(--blue); }
+  .badge.src { background: #f3e8ff; color: #7e22ce; }
+  .grade { color: var(--muted); font-size: .82rem; }
+
+  .qtext {
+    font-weight: 600;
+    margin: 6px 0 12px;
+    font-size: 1.02rem;
+  }
+  .prompt { color: var(--muted); font-size: .85rem; margin-bottom: 6px; }
+
+  .answer-block { margin-top: 6px; }
+  .option {
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    margin: 4px 0;
+    font-size: .95rem;
+  }
+  .option .marker {
+    flex: 0 0 auto;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 2px solid #cbd5e1;
+    margin-top: 2px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: .7rem;
+    color: #fff;
+  }
+  .option.correct {
+    background: var(--green-bg);
+    border-color: #a7e3bb;
+  }
+  .option.correct .marker { background: var(--green); border-color: var(--green); }
+  .option.incorrect {
+    background: var(--red-bg);
+    border-color: #f4b3b3;
+  }
+  .option.incorrect .marker { background: var(--red); border-color: var(--red); }
+  .option .flag { margin-left: auto; font-size: .78rem; font-weight: 600; }
+  .option.correct .flag { color: var(--green); }
+  .option.incorrect .flag { color: var(--red); }
+
+  .shortanswer-box {
+    display: inline-block;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: .95rem;
+    margin-top: 4px;
+  }
+  .shortanswer-box.correct { background: var(--green-bg); border-color: #a7e3bb; }
+  .shortanswer-box.incorrect { background: var(--red-bg); border-color: #f4b3b3; }
+
+  .match-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: .93rem; }
+  .match-table td { padding: 6px 8px; border-top: 1px solid var(--border); vertical-align: top; }
+  .match-table td.left { width: 42%; font-weight: 600; }
+  .match-table td.right.correct { color: var(--green); }
+  .match-table td.right.incorrect { color: var(--red); }
+
+  .note {
+    background: var(--red-bg);
+    color: #991b1b;
+    border-radius: 10px;
+    padding: 9px 13px;
+    font-size: .84rem;
+    margin: 10px 0 0;
+  }
+
+  mark { background: var(--mark); padding: 0 2px; border-radius: 3px; }
+  .empty { text-align: center; color: var(--muted); padding: 40px 0; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <h1>База вопросов и ответов</h1>
+    <div class="sub">Поиск по любому слову из вопроса или ответа · интерфейс как в Moodle</div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="searchbox">
+    <input id="search" type="text" placeholder="Введи слово из вопроса или ответа..." autofocus>
+    <div class="toolbar">
+      <span id="count"></span>
+      <button class="filter-btn active" data-filter="all">Все</button>
+      <button class="filter-btn" data-filter="correct">Только верные</button>
+      <button class="filter-btn" data-filter="incorrect">Только неверные</button>
+    </div>
+  </div>
+
+  <div id="results"></div>
+</div>
+
+<script>
+let data = [];
+let currentFilter = 'all';
+
+fetch('questions.json')
+  .then(r => r.json())
+  .then(json => { data = json; renderCurrent(); })
+  .catch(() => {
+    document.getElementById('results').innerHTML =
+      '<div class="empty">Не удалось загрузить questions.json.<br>Запусти локальный сервер: <code>python -m http.server 8000</code></div>';
+  });
+
+const input = document.getElementById('search');
+input.addEventListener('input', renderCurrent);
+
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    currentFilter = btn.dataset.filter;
+    renderCurrent();
+  });
+});
+
+function renderCurrent() {
+  const q = input.value.trim().toLowerCase();
+  const words = q ? q.split(/\s+/).filter(Boolean) : [];
+
+  let items = data.filter(item => {
+    if (currentFilter === 'correct' && !item.correct) return false;
+    if (currentFilter === 'incorrect' && item.correct) return false;
+    if (!words.length) return true;
+    const haystack = [
+      item.question,
+      item.answer,
+      (item.options || []).join(' '),
+      item.source || ''
+    ].join(' ').toLowerCase();
+    return words.every(w => haystack.includes(w));
+  });
+
+  const results = document.getElementById('results');
+  document.getElementById('count').textContent = `Найдено: ${items.length} из ${data.length}`;
+
+  if (!items.length) {
+    results.innerHTML = '<div class="empty">Ничего не найдено. Попробуй другое слово.</div>';
+    return;
+  }
+
+  results.innerHTML = items.map(item => renderQuestion(item, words)).join('');
+}
+
+function renderQuestion(item, words) {
+  const statusClass = item.correct ? 'correct' : 'incorrect';
+  const statusBadge = item.correct
+    ? '<span class="badge ok">✓ Верно</span>'
+    : '<span class="badge bad">✗ Неверно</span>';
+
+  let body = '';
+
+  if (item.type === 'shortanswer') {
+    const cls = item.correct ? 'correct' : 'incorrect';
+    body = `
+      <div class="answer-block">
+        <div class="prompt">Ответ:</div>
+        <div class="shortanswer-box ${cls}">${highlight(item.answer, words)}</div>
+      </div>`;
+  }
+
+  else if (item.type === 'truefalse' || item.type === 'multichoice') {
+    const opts = item.options || [];
+    body = `
+      <div class="answer-block">
+        <div class="prompt">${item.type === 'truefalse' ? 'Выберите один ответ:' : 'Варианты ответа:'}</div>
+        ${opts.map(o => {
+          const isCorrect = item.answer.toLowerCase().includes(o.toLowerCase());
+          const cls = isCorrect ? 'correct' : '';
+          return `
+            <div class="option ${cls}">
+              <span class="marker">${isCorrect ? '✓' : ''}</span>
+              <span>${highlight(o, words)}</span>
+              ${isCorrect ? '<span class="flag">Правильный</span>' : ''}
+            </div>`;
+        }).join('')}
+      </div>`;
+  }
+
+  else if (item.type === 'match') {
+    // answer: "left → right; left → right"
+    const pairs = item.answer.split(';').map(s => s.trim()).filter(Boolean).map(s => {
+      const [left, right] = s.split('→').map(x => x.trim());
+      return { left, right };
+    });
+    body = `
+      <div class="answer-block">
+        <div class="prompt">Правильное соответствие:</div>
+        <table class="match-table">
+          <tbody>
+            ${pairs.map(p => `
+              <tr>
+                <td class="left">${highlight(p.left || '', words)}</td>
+                <td class="right ${item.correct ? 'correct' : 'incorrect'}">${highlight(p.right || '', words)}</td>
+              </tr>`).join('')}
+          </tbody>
+        </table>
+      </div>`;
+  }
+
+  const note = item.note
+    ? `<div class="note">⚠️ ${escapeHtml(item.note)}</div>`
+    : (!item.correct
+        ? '<div class="note">⚠️ На тесте этот ответ был отмечен как неверный. Перепроверь его перед итоговым тестом.</div>'
+        : '');
+
+  return `
+    <div class="que ${statusClass}">
+      <div class="info">
+        <span class="qno">Вопрос ${item.number || item.id}</span>
+        ${statusBadge}
+        <span class="badge type">${item.type}</span>
+        ${item.source ? `<span class="badge src">${escapeHtml(item.source)}</span>` : ''}
+      </div>
+      <div class="qtext">${highlight(item.question, words)}</div>
+      ${body}
+      ${note}
+    </div>
+  `;
+}
+
+function highlight(text, words) {
+  if (!words.length) return escapeHtml(text);
+  let result = escapeHtml(text);
+  words.forEach(w => {
+    const re = new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+    result = result.replace(re, '<mark>$1</mark>');
+  });
+  return result;
+}
+
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+</script>
+</body>
+</html>

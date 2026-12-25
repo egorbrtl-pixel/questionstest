@@ -1,0 +1,1367 @@
+<!DOCTYPE html><html dir="ltr" lang="ru" xml:lang="ru" class="no-js yui3-js-enabled"><head>
+    <title>Тест Тестирование гипотез: просмотр попытки</title>
+    <link rel="shortcut icon" href="https://moodle.altspu.ru/theme/image.php/essential/theme/1786336148/favicon">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="keywords" content="moodle, Тест Тестирование гипотез: просмотр попытки">
+<link rel="stylesheet" type="text/css" href="https://moodle.altspu.ru/theme/yui_combo.php?rollup/3.17.2/yui-moodlesimple-min.css"><script type="text/javascript" async="" id="tmr-code" src="https://top-fwz1.mail.ru/js/code.js"></script><link charset="utf-8" rel="stylesheet" id="yui_3_17_2_1_1798181635524_8" href="https://moodle.altspu.ru/theme/yui_combo.php?3.17.2/cssbutton/cssbutton-min.css"><script charset="utf-8" id="yui_3_17_2_1_1798181635524_9" src="https://moodle.altspu.ru/theme/yui_combo.php?m/1617680230/core/event/event-min.js&amp;m/1617680230/core/widget/widget-focusafterclose-min.js&amp;3.17.2/plugin/plugin-min.js&amp;m/1617680230/core/lockscroll/lockscroll-min.js&amp;m/1617680230/core/notification/notification-dialogue-min.js&amp;m/1617680230/core/notification/notification-alert-min.js&amp;m/1617680230/core/notification/notification-exception-min.js&amp;m/1617680230/core/notification/notification-ajaxexception-min.js&amp;m/1617680230/filter_glossary/autolinker/autolinker-min.js" async=""></script><script charset="utf-8" id="yui_3_17_2_1_1798181635524_25" src="https://moodle.altspu.ru/theme/yui_combo.php?m/1617680230/filter_mathjaxloader/loader/loader-min.js" async=""></script><script charset="utf-8" id="yui_3_17_2_1_1798181635524_27" src="https://moodle.altspu.ru/lib/javascript.php/1617680230/question/flags.js" async=""></script><script charset="utf-8" id="yui_3_17_2_1_1798181635524_120" src="https://moodle.altspu.ru/lib/javascript.php/1617680230/question/qengine.js" async=""></script><script charset="utf-8" id="yui_3_17_2_1_1798181635524_121" src="https://moodle.altspu.ru/lib/javascript.php/1617680230/mod/quiz/module.js" async=""></script><script charset="utf-8" id="yui_3_17_2_1_1798181635524_122" src="https://moodle.altspu.ru/theme/yui_combo.php?3.17.2/event-mousewheel/event-mousewheel-min.js&amp;3.17.2/event-resize/event-resize-min.js&amp;3.17.2/event-hover/event-hover-min.js&amp;3.17.2/event-touch/event-touch-min.js&amp;3.17.2/event-move/event-move-min.js&amp;3.17.2/event-flick/event-flick-min.js&amp;3.17.2/event-valuechange/event-valuechange-min.js&amp;3.17.2/event-tap/event-tap-min.js&amp;m/1617680230/core/formchangechecker/formchangechecker-min.js" async=""></script><script charset="utf-8" id="yui_3_17_2_1_1798181635524_123" src="https://moodle.altspu.ru/theme/yui_combo.php?m/1617680230/core/tooltip/tooltip-min.js&amp;m/1617680230/core/popuphelp/popuphelp-min.js" async=""></script><script id="firstthemesheet" type="text/css">/** Required in order to fix style inclusion problems in IE with YUI **/</script><link rel="stylesheet" type="text/css" href="https://moodle.altspu.ru/theme/styles.php/essential/1786336148_1/all">
+<script type="text/javascript">
+//<![CDATA[
+var M = {}; M.yui = {};
+M.pageloadstarttime = new Date();
+M.cfg = {"wwwroot":"https:\/\/moodle.altspu.ru","sesskey":"Y6rdfE3aso","themerev":"1786336148","slasharguments":1,"theme":"essential","iconsystemmodule":"core\/icon_system_fontawesome","jsrev":"1617680230","admin":"admin","svgicons":true,"usertimezone":"\u0410\u0437\u0438\u044f\/\u041a\u0440\u0430\u0441\u043d\u043e\u044f\u0440\u0441\u043a","contextid":652717};var yui1ConfigFn = function(me) {if(/-skin|reset|fonts|grids|base/.test(me.name)){me.type='css';me.path=me.path.replace(/\.js/,'.css');me.path=me.path.replace(/\/yui2-skin/,'/assets/skins/sam/yui2-skin')}};
+var yui2ConfigFn = function(me) {var parts=me.name.replace(/^moodle-/,'').split('-'),component=parts.shift(),module=parts[0],min='-min';if(/-(skin|core)$/.test(me.name)){parts.pop();me.type='css';min=''}
+if(module){var filename=parts.join('-');me.path=component+'/'+module+'/'+filename+min+'.'+me.type}else{me.path=component+'/'+component+'.'+me.type}};
+YUI_config = {"debug":false,"base":"https:\/\/moodle.altspu.ru\/lib\/yuilib\/3.17.2\/","comboBase":"https:\/\/moodle.altspu.ru\/theme\/yui_combo.php?","combine":true,"filter":null,"insertBefore":"firstthemesheet","groups":{"yui2":{"base":"https:\/\/moodle.altspu.ru\/lib\/yuilib\/2in3\/2.9.0\/build\/","comboBase":"https:\/\/moodle.altspu.ru\/theme\/yui_combo.php?","combine":true,"ext":false,"root":"2in3\/2.9.0\/build\/","patterns":{"yui2-":{"group":"yui2","configFn":yui1ConfigFn}}},"moodle":{"name":"moodle","base":"https:\/\/moodle.altspu.ru\/theme\/yui_combo.php?m\/1617680230\/","combine":true,"comboBase":"https:\/\/moodle.altspu.ru\/theme\/yui_combo.php?","ext":false,"root":"m\/1617680230\/","patterns":{"moodle-":{"group":"moodle","configFn":yui2ConfigFn}},"filter":null,"modules":{"moodle-core-maintenancemodetimer":{"requires":["base","node"]},"moodle-core-formchangechecker":{"requires":["base","event-focus","moodle-core-event"]},"moodle-core-dragdrop":{"requires":["base","node","io","dom","dd","event-key","event-focus","moodle-core-notification"]},"moodle-core-actionmenu":{"requires":["base","event","node-event-simulate"]},"moodle-core-blocks":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification"]},"moodle-core-tooltip":{"requires":["base","node","io-base","moodle-core-notification-dialogue","json-parse","widget-position","widget-position-align","event-outside","cache-base"]},"moodle-core-handlebars":{"condition":{"trigger":"handlebars","when":"after"}},"moodle-core-popuphelp":{"requires":["moodle-core-tooltip"]},"moodle-core-languninstallconfirm":{"requires":["base","node","moodle-core-notification-confirm","moodle-core-notification-alert"]},"moodle-core-lockscroll":{"requires":["plugin","base-build"]},"moodle-core-checknet":{"requires":["base-base","moodle-core-notification-alert","io-base"]},"moodle-core-event":{"requires":["event-custom"]},"moodle-core-dock":{"requires":["base","node","event-custom","event-mouseenter","event-resize","escape","moodle-core-dock-loader","moodle-core-event"]},"moodle-core-dock-loader":{"requires":["escape"]},"moodle-core-chooserdialogue":{"requires":["base","panel","moodle-core-notification"]},"moodle-core-notification":{"requires":["moodle-core-notification-dialogue","moodle-core-notification-alert","moodle-core-notification-confirm","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]},"moodle-core-notification-dialogue":{"requires":["base","node","panel","escape","event-key","dd-plugin","moodle-core-widget-focusafterclose","moodle-core-lockscroll"]},"moodle-core-notification-alert":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-confirm":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-exception":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-ajaxexception":{"requires":["moodle-core-notification-dialogue"]},"moodle-core_availability-form":{"requires":["base","node","event","event-delegate","panel","moodle-core-notification-dialogue","json"]},"moodle-backup-backupselectall":{"requires":["node","event","node-event-simulate","anim"]},"moodle-backup-confirmcancel":{"requires":["node","node-event-simulate","moodle-core-notification-confirm"]},"moodle-course-formatchooser":{"requires":["base","node","node-event-simulate"]},"moodle-course-dragdrop":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification","moodle-course-coursebase","moodle-course-util"]},"moodle-course-management":{"requires":["base","node","io-base","moodle-core-notification-exception","json-parse","dd-constrain","dd-proxy","dd-drop","dd-delegate","node-event-delegate"]},"moodle-course-modchooser":{"requires":["moodle-core-chooserdialogue","moodle-course-coursebase"]},"moodle-course-util":{"requires":["node"],"use":["moodle-course-util-base"],"submodules":{"moodle-course-util-base":{},"moodle-course-util-section":{"requires":["node","moodle-course-util-base"]},"moodle-course-util-cm":{"requires":["node","moodle-course-util-base"]}}},"moodle-course-categoryexpander":{"requires":["node","event-key"]},"moodle-form-shortforms":{"requires":["node","base","selector-css3","moodle-core-event"]},"moodle-form-dateselector":{"requires":["base","node","overlay","calendar"]},"moodle-form-passwordunmask":{"requires":[]},"moodle-form-showadvanced":{"requires":["node","base","selector-css3"]},"moodle-question-qbankmanager":{"requires":["node","selector-css3"]},"moodle-question-searchform":{"requires":["base","node"]},"moodle-question-preview":{"requires":["base","dom","event-delegate","event-key","core_question_engine"]},"moodle-question-chooser":{"requires":["moodle-core-chooserdialogue"]},"moodle-availability_completion-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_date-form":{"requires":["base","node","event","io","moodle-core_availability-form"]},"moodle-availability_grade-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_group-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_grouping-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_profile-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-mod_assign-history":{"requires":["node","transition"]},"moodle-mod_bigbluebuttonbn-modform":{"requires":["base","node"]},"moodle-mod_bigbluebuttonbn-rooms":{"requires":["base","node","datasource-get","datasource-jsonschema","datasource-polling","moodle-core-notification"]},"moodle-mod_bigbluebuttonbn-recordings":{"requires":["base","node","datasource-get","datasource-jsonschema","datasource-polling","moodle-core-notification"]},"moodle-mod_bigbluebuttonbn-broker":{"requires":["base","node","datasource-get","datasource-jsonschema","datasource-polling","moodle-core-notification"]},"moodle-mod_bigbluebuttonbn-imports":{"requires":["base","node"]},"moodle-mod_checklist-linkselect":{"requires":["node","event-valuechange"]},"moodle-mod_customcert-rearrange":{"requires":["dd-delegate","dd-drag"]},"moodle-mod_dialogue-userpreference":{"requires":["base","node","json-parse","userpreference","userpreference-filters","userpreference-highlighters","event","event-key"]},"moodle-mod_dialogue-autocomplete":{"requires":["base","node","json-parse","autocomplete","autocomplete-filters","autocomplete-highlighters","event","event-key"]},"moodle-mod_dialogue-clickredirector":{"requires":["base","node","json-parse","clickredirector","clickredirector-filters","clickredirector-highlighters","event","event-key"]},"moodle-mod_forum-subscriptiontoggle":{"requires":["base-base","io-base"]},"moodle-mod_mediagallery-base":{"requires":["base","node","selector-css3","dd-constrain","dd-proxy","dd-drop","dd-plugin","moodle-core-notification","event"]},"moodle-mod_mediagallery-mediabox":{"requires":["base","node","selector-css3"]},"moodle-mod_quiz-quizbase":{"requires":["base","node"]},"moodle-mod_quiz-modform":{"requires":["base","node","event"]},"moodle-mod_quiz-dragdrop":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification","moodle-mod_quiz-quizbase","moodle-mod_quiz-util-base","moodle-mod_quiz-util-page","moodle-mod_quiz-util-slot","moodle-course-util"]},"moodle-mod_quiz-repaginate":{"requires":["base","event","node","io","moodle-core-notification-dialogue"]},"moodle-mod_quiz-questionchooser":{"requires":["moodle-core-chooserdialogue","moodle-mod_quiz-util","querystring-parse"]},"moodle-mod_quiz-util":{"requires":["node","moodle-core-actionmenu"],"use":["moodle-mod_quiz-util-base"],"submodules":{"moodle-mod_quiz-util-base":{},"moodle-mod_quiz-util-slot":{"requires":["node","moodle-mod_quiz-util-base"]},"moodle-mod_quiz-util-page":{"requires":["node","moodle-mod_quiz-util-base"]}}},"moodle-mod_quiz-toolboxes":{"requires":["base","node","event","event-key","io","moodle-mod_quiz-quizbase","moodle-mod_quiz-util-slot","moodle-core-notification-ajaxexception"]},"moodle-mod_quiz-autosave":{"requires":["base","node","event","event-valuechange","node-event-delegate","io-form"]},"moodle-mod_scheduler-delselected":{"requires":["base","node","event"]},"moodle-mod_scheduler-saveseen":{"requires":["base","node","event"]},"moodle-mod_scheduler-studentlist":{"requires":["base","node","event","io"]},"moodle-message_airnotifier-toolboxes":{"requires":["base","node","io"]},"moodle-block_messageteacher-form":{"requires":["base","io","io-form","node","json","moodle-core-notification"]},"moodle-filter_glossary-autolinker":{"requires":["base","node","io-base","json-parse","event-delegate","overlay","moodle-core-event","moodle-core-notification-alert","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]},"moodle-filter_mathjaxloader-loader":{"requires":["moodle-core-event"]},"moodle-editor_atto-editor":{"requires":["node","transition","io","overlay","escape","event","event-simulate","event-custom","node-event-html5","node-event-simulate","yui-throttle","moodle-core-notification-dialogue","moodle-core-notification-confirm","moodle-editor_atto-rangy","handlebars","timers","querystring-stringify"]},"moodle-editor_atto-plugin":{"requires":["node","base","escape","event","event-outside","handlebars","event-custom","timers","moodle-editor_atto-menu"]},"moodle-editor_atto-menu":{"requires":["moodle-core-notification-dialogue","node","event","event-custom"]},"moodle-editor_atto-rangy":{"requires":[]},"moodle-format_grid-gridkeys":{"requires":["event-nav-keys"]},"moodle-report_eventlist-eventfilter":{"requires":["base","event","node","node-event-delegate","datatable","autocomplete","autocomplete-filters"]},"moodle-report_loglive-fetchlogs":{"requires":["base","event","node","io","node-event-delegate"]},"moodle-gradereport_grader-gradereporttable":{"requires":["base","node","event","handlebars","overlay","event-hover"]},"moodle-gradereport_history-userselector":{"requires":["escape","event-delegate","event-key","handlebars","io-base","json-parse","moodle-core-notification-dialogue"]},"moodle-tool_capability-search":{"requires":["base","node"]},"moodle-tool_editrolesbycap-capabilityformfield":{"requires":["base","dom","event","cookie"]},"moodle-tool_lp-dragdrop-reorder":{"requires":["moodle-core-dragdrop"]},"moodle-tool_monitor-dropdown":{"requires":["base","event","node"]},"moodle-assignfeedback_editpdf-editor":{"requires":["base","event","node","io","graphics","json","event-move","event-resize","transition","querystring-stringify-simple","moodle-core-notification-dialog","moodle-core-notification-alert","moodle-core-notification-warning","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]},"moodle-atto_accessibilitychecker-button":{"requires":["color-base","moodle-editor_atto-plugin"]},"moodle-atto_accessibilityhelper-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_align-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_bold-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_charmap-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_clear-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_collapse-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_emoticon-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_equation-button":{"requires":["moodle-editor_atto-plugin","moodle-core-event","io","event-valuechange","tabview","array-extras"]},"moodle-atto_html-beautify":{},"moodle-atto_html-codemirror":{"requires":["moodle-atto_html-codemirror-skin"]},"moodle-atto_html-button":{"requires":["promise","moodle-editor_atto-plugin","moodle-atto_html-beautify","moodle-atto_html-codemirror","event-valuechange"]},"moodle-atto_htmlplus-beautify":{},"moodle-atto_htmlplus-codemirror":{"requires":["moodle-atto_htmlplus-codemirror-skin"]},"moodle-atto_htmlplus-button":{"requires":["moodle-editor_atto-plugin","moodle-atto_htmlplus-beautify","moodle-atto_htmlplus-codemirror","event-valuechange"]},"moodle-atto_image-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_indent-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_italic-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_latexvh-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_link-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_managefiles-usedfiles":{"requires":["node","escape"]},"moodle-atto_managefiles-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_media-button":{"requires":["moodle-editor_atto-plugin","moodle-form-shortforms"]},"moodle-atto_mediagallery-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_noautolink-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_orderedlist-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_poodll-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_recordrtc-button":{"requires":["moodle-editor_atto-plugin","moodle-atto_recordrtc-recording"]},"moodle-atto_recordrtc-recording":{"requires":["moodle-atto_recordrtc-button"]},"moodle-atto_rtl-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_strike-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_subscript-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_superscript-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_table-button":{"requires":["moodle-editor_atto-plugin","moodle-editor_atto-menu","event","event-valuechange"]},"moodle-atto_title-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_underline-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_undo-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_unorderedlist-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_wiris-button":{"requires":["moodle-editor_atto-plugin","get"]},"moodle-tinymce_mathslate-dialogue":{"requires":["escape","moodle-local_mathslate-editor","moodle-tinymce_mathslate-editor"]},"moodle-tinymce_mathslate-mathjaxeditor":{"requires":["moodle-tinymce_mathslate-snippeteditor","dd-drop"]},"moodle-tinymce_mathslate-editor":{"requires":["dd-drag","dd-proxy","dd-drop","event","tabview","io-base","json","moodle-tinymce_mathslate-textool","moodle-tinymce_mathslate-mathjaxeditor"]},"moodle-tinymce_mathslate-snippeteditor":{"requires":["json"]},"moodle-tinymce_mathslate-textool":{"requires":["dd-drag","dd-proxy","dd-drop","event","json"]}}},"gallery":{"name":"gallery","base":"https:\/\/moodle.altspu.ru\/lib\/yuilib\/gallery\/","combine":true,"comboBase":"https:\/\/moodle.altspu.ru\/theme\/yui_combo.php?","ext":false,"root":"gallery\/1617680230\/","patterns":{"gallery-":{"group":"gallery"}}}},"modules":{"core_filepicker":{"name":"core_filepicker","fullpath":"https:\/\/moodle.altspu.ru\/lib\/javascript.php\/1617680230\/repository\/filepicker.js","requires":["base","node","node-event-simulate","json","async-queue","io-base","io-upload-iframe","io-form","yui2-treeview","panel","cookie","datatable","datatable-sort","resize-plugin","dd-plugin","escape","moodle-core_filepicker","moodle-core-notification-dialogue"]},"core_comment":{"name":"core_comment","fullpath":"https:\/\/moodle.altspu.ru\/lib\/javascript.php\/1617680230\/comment\/comment.js","requires":["base","io-base","node","json","yui2-animation","overlay","escape"]},"mathjax":{"name":"mathjax","fullpath":"https:\/\/cdn.jsdelivr.net\/npm\/mathjax@2.7.8\/MathJax.js?delayStartupUntil=configured"},"core_question_flags":{"name":"core_question_flags","fullpath":"https:\/\/moodle.altspu.ru\/lib\/javascript.php\/1617680230\/question\/flags.js","requires":["base","dom","event-delegate","io-base"]},"core_question_engine":{"name":"core_question_engine","fullpath":"https:\/\/moodle.altspu.ru\/lib\/javascript.php\/1617680230\/question\/qengine.js","requires":["node","event"]},"mod_quiz":{"name":"mod_quiz","fullpath":"https:\/\/moodle.altspu.ru\/lib\/javascript.php\/1617680230\/mod\/quiz\/module.js","requires":["base","dom","event-delegate","event-key","core_question_engine","moodle-core-formchangechecker"]}}};
+M.yui.loader = {modules: {}};
+
+//]]>
+</script>
+
+<!-- Top.Mail.Ru counter -->
+<script type="text/javascript">
+var _tmr = window._tmr || (window._tmr = []);
+_tmr.push({id: "3488501", type: "pageView", start: (new Date()).getTime()});
+(function (d, w, id) {
+  if (d.getElementById(id)) return;
+  var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+  ts.src = "https://top-fwz1.mail.ru/js/code.js";
+  var f = function () {var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);};
+  if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); }
+})(document, window, "tmr-code");
+</script>
+<noscript><div><img src="https://top-fwz1.mail.ru/counter?id=3488501;js=na" style="position:absolute;left:-9999px;" alt="Top.Mail.Ru" /></div></noscript>
+<!-- /Top.Mail.Ru counter -->    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google web fonts -->
+        <!-- iOS Homescreen Icons -->
+    
+<link rel="apple-touch-icon" sizes="57x57" href="https://moodle.altspu.ru/theme/image.php/essential/theme/1786336148/homeicon/iphone">
+<link rel="apple-touch-icon" sizes="72x72" href="https://moodle.altspu.ru/theme/image.php/essential/theme/1786336148/homeicon/ipad">
+<link rel="apple-touch-icon" sizes="114x114" href="https://moodle.altspu.ru/theme/image.php/essential/theme/1786336148/homeicon/iphone_retina">
+<link rel="apple-touch-icon" sizes="144x144" href="https://moodle.altspu.ru/theme/image.php/essential/theme/1786336148/homeicon/ipad_retina"><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="core/first" src="https://moodle.altspu.ru/lib/requirejs.php/1617680230/core/first.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="theme_bootstrapbase/pending" src="https://moodle.altspu.ru/lib/requirejs.php/1617680230/theme_bootstrapbase/pending.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="jquery" src="https://moodle.altspu.ru/lib/javascript.php/1617680230/lib/jquery/jquery-3.2.1.min.js"></script><script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    config: ["Accessible.js", "Safe.js"],
+    errorSettings: { message: ["!"] },
+    skipStartupTypeset: true,
+    messageStyle: "none"
+});
+</script><style id="fit-vids-style">.fluid-width-video-wrapper{width:100%;position:relative;padding:0;}.fluid-width-video-wrapper iframe,.fluid-width-video-wrapper object,.fluid-width-video-wrapper embed {position:absolute;top:0;left:0;width:100%;height:100%;}</style></head>
+
+<body id="page-mod-quiz-review" class="format-topics  path-mod path-mod-quiz chrome dir-ltr lang-ru yui-skin-sam yui3-skin-sam moodle-altspu-ru pagelayout-incourse course-8746 context-652717 cmid-260344 category-17 loggedin desktopdevice pagewidthvariable custommenuitems categoryicons hasboringlayout floatingsubmit has-region-side-pre used-region-side-pre has-region-footer-left empty-region-footer-left has-region-footer-middle empty-region-footer-middle has-region-footer-right empty-region-footer-right has-region-header empty-region-header has-region-page-top empty-region-page-top side-pre-only jsenabled">
+
+<div class="skiplinks">
+    <a href="#maincontent" class="skip">Перейти к основному содержанию</a>
+</div><script type="text/javascript" src="https://moodle.altspu.ru/theme/yui_combo.php?rollup/3.17.2/yui-moodlesimple-min.js"></script><div id="yui3-css-stamp" style="position: absolute !important; visibility: hidden !important" class=""></div><script type="text/javascript" src="https://moodle.altspu.ru/lib/javascript.php/1617680230/lib/javascript-static.js"></script>
+<script type="text/javascript">
+//<![CDATA[
+document.body.className += ' jsenabled';
+//]]>
+</script>
+
+
+<header role="banner">
+    <nav id="essentialnavbar" role="navigation" class="moodle-has-zindex logo">
+        <div class="navbar">
+            <div class="container-fluid navbar-inner">
+                <div class="row-fluid">
+                    <div class="custommenus pull-left">
+                        <a class="btn btn-navbar" data-toggle="collapse" data-target="#essentialmenus">
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </a>
+                        <a class="brand" href="https://moodle.altspu.ru/">Образовательный портал АлтГПУ</a>                    <div class="pull-right">
+                        <div class="usermenu navbarrightitem">
+                            <ul class="nav"><li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="https://moodle.altspu.ru/mod/quiz/review.php?attempt=612406&amp;cmid=260344"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f1" class="userpicture defaultuserpic" width="72" height="72" alt="Изображение пользователя Егор Бартули" title="Изображение пользователя Егор Бартули">Егор<span aria-hidden="true" class="fa fa-caret-right"></span></a><ul class="dropdown-menu pull-right"><li><a href="https://moodle.altspu.ru/user/profile.php?id=39350"><em><span aria-hidden="true" class="fa fa-user"></span>Егор Бартули</em></a></li><li class="dropdown-submenu preferences"><a class="dropdown-toggle" data-toggle="dropdown" href="https://moodle.altspu.ru/mod/quiz/review.php?attempt=612406&amp;cmid=260344"><em><span aria-hidden="true" class="fa fa-cog"></span>Настройки</em></a><ul class="dropdown-menu"><li><a href="https://moodle.altspu.ru/user/preferences.php?userid=39350"><em><span aria-hidden="true" class="fa fa-user"></span>Пользователь</em></a></li><li><a href="https://moodle.altspu.ru/user/edit.php?id=39350"><em><span aria-hidden="true" class="fa fa-info-circle"></span>Редактировать информацию</em></a></li><li><a href="https://moodle.altspu.ru/login/change_password.php"><em><span aria-hidden="true" class="fa fa-key"></span>Изменить пароль</em></a></li><li><a href="https://moodle.altspu.ru/message/edit.php?id=39350"><em><span aria-hidden="true" class="fa fa-comments"></span>Сообщение</em></a></li><li><a href="https://moodle.altspu.ru/blog/preferences.php"><em><span aria-hidden="true" class="fa fa-rss-square"></span>Блог</em></a></li><li><a href="https://moodle.altspu.ru/badges/preferences.php"><em><span aria-hidden="true" class="fa fa-certificate"></span>Значок</em></a></li></ul></li><hr class="sep"><li><a href="https://moodle.altspu.ru/calendar/view.php"><em><span aria-hidden="true" class="fa fa-calendar"></span>Календарь</em></a></li><li><a href="https://moodle.altspu.ru/message/index.php"><em><span aria-hidden="true" class="fa fa-envelope"></span>Сообщения</em></a></li><li><a href="https://moodle.altspu.ru/user/files.php"><em><span aria-hidden="true" class="fa fa-file"></span>Личные файлы</em></a></li><li><a href="https://moodle.altspu.ru/mod/forum/user.php?id=39350"><em><span aria-hidden="true" class="fa fa-list-alt"></span>Сообщения форумов</em></a></li><li><a href="https://moodle.altspu.ru/mod/forum/user.php?id=39350&amp;mode=discussions"><em><span aria-hidden="true" class="fa fa-list"></span>Обсуждения</em></a></li><hr class="sep"><li><a href="https://moodle.altspu.ru/grade/report/overview/index.php?userid=39350&amp;id=8746"><em><span aria-hidden="true" class="fa fa-list-alt"></span>Мои оценки</em></a></li><li><a href="https://moodle.altspu.ru/grade/report/user/index.php?id=8746&amp;userid=39350"><em><span aria-hidden="true" class="fa fa-list-alt"></span>Оценки по курсам</em></a></li><li><a href="https://moodle.altspu.ru/badges/mybadges.php"><em><span aria-hidden="true" class="fa fa-certificate"></span>Значки</em></a></li><hr class="sep"><li><a href="https://moodle.altspu.ru/login/logout.php?sesskey=Y6rdfE3aso"><em><span aria-hidden="true" class="fa fa-sign-out"></span>Выход</em></a></li><li><a target="" href="mailto:moodle@altspu.ru?cc=bartuliegor@yandex.ru"><em><span aria-hidden="true" class="fa fa-question-circle"></span>Справка</em></a></li></ul></li></ul>                        </div>
+                        <div class="messagemenu navbarrightitem">
+                            <div class="pull-right popover-region collapsed">
+    <a id="message-drawer-toggle-6b2e1301ae8706b2e1301ac4be4" class="nav-link d-inline-block popover-region-toggle position-relative" href="#">
+        <i class="icon fa fa-comment fa-fw " title="Сообщения" aria-label="Сообщения"></i>
+        <div class="count-container hidden" data-region="count-container">0</div>
+    </a>
+</div><div class="popover-region collapsed popover-region-notifications" id="nav-notification-popover-container" data-userid="39350" data-region="popover-region">
+    <div class="popover-region-toggle nav-link" data-region="popover-region-toggle" role="button" aria-controls="popover-region-container-6b2e1301af5a46b2e1301ac4be5" aria-haspopup="true" aria-label="Показать окно без новых уведомлений" tabindex="0">
+                <i class="icon fa fa-bell fa-fw " title="Уведомления" aria-label="Уведомления"></i>
+        <div class="count-container hidden" data-region="count-container" aria-label="Непрочитанных уведомлений: 0">0</div>
+
+    </div>
+    <div id="popover-region-container-6b2e1301af5a46b2e1301ac4be5" class="popover-region-container" data-region="popover-region-container" aria-expanded="false" aria-hidden="true" aria-label="Окно уведомления" role="region">
+        <div class="popover-region-header-container">
+            <h3 class="popover-region-header-text" data-region="popover-region-header-text">Уведомления</h3>
+            <div class="popover-region-header-actions" data-region="popover-region-header-actions">        <a class="mark-all-read-button" href="#" title="Пометить все прочитанным" data-action="mark-all-read" role="button">
+            <span class="normal-icon"><i class="icon fa fa-check fa-fw " title="Пометить все прочитанным" aria-label="Пометить все прочитанным"></i></span>
+            <span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+        </a>
+        <a href="https://moodle.altspu.ru/message/notificationpreferences.php?userid=39350" title="Настройки уведомлений">
+            <i class="icon fa fa-cog fa-fw " title="Настройки уведомлений" aria-label="Настройки уведомлений"></i>
+        </a>
+</div>
+        </div>
+        <div class="popover-region-content-container" data-region="popover-region-content-container">
+            <div class="popover-region-content" data-region="popover-region-content">
+                        <div class="all-notifications" data-region="all-notifications" role="log" aria-busy="false" aria-atomic="false" aria-relevant="additions"></div>
+        <div class="empty-message" tabindex="0" data-region="empty-message">Уведомлений нет</div>
+
+            </div>
+            <span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+        </div>
+                <a class="see-all-link" href="https://moodle.altspu.ru/message/output/popup/notifications.php">
+                    <div class="popover-region-footer-container">
+                        <div class="popover-region-seeall-text">Смотреть все</div>
+                    </div>
+                </a>
+    </div>
+</div>                        </div>
+                        <div class="navbarrightitem">
+                            <ul class="nav"><li><a title="Перейти в конец страницы" href="#region-main"><span aria-hidden="true" class="fa fa-arrow-circle-o-down"></span></a></li></ul>                        </div>
+                                                                        <div id="custom_menu_editing" class="navbarrightitem">
+                                                    </div>
+                        <div class="navbarrightitem">
+                                                    </div>
+                    </div>
+                        <div id="essentialmenus" class="nav-collapse collapse pull-left">
+                            <div id="custom_menu_language" class="custom_menu"><ul class="nav"><li class="dropdown langmenu"><a href="https://moodle.altspu.ru/mod/quiz/review.php?attempt=612406&amp;cmid=260344" class="dropdown-toggle" data-toggle="dropdown" title="Язык"><span aria-hidden="true" class="fa fa-flag"></span>Русский ‎(ru)‎<span aria-hidden="true" class="fa fa-caret-right"></span></a><div class="dropdown-menu"><ul><li><a title="Русский ‎(ru)‎" href="https://moodle.altspu.ru/mod/quiz/review.php?attempt=612406&amp;cmid=260344&amp;lang=ru"><span aria-hidden="true" class="fa fa-language"></span>Русский ‎(ru)‎</a></li><li><a title="Deutsch ‎(de)‎" href="https://moodle.altspu.ru/mod/quiz/review.php?attempt=612406&amp;cmid=260344&amp;lang=de"><span aria-hidden="true" class="fa fa-language"></span>Deutsch ‎(de)‎</a></li><li><a title="English ‎(en)‎" href="https://moodle.altspu.ru/mod/quiz/review.php?attempt=612406&amp;cmid=260344&amp;lang=en"><span aria-hidden="true" class="fa fa-language"></span>English ‎(en)‎</a></li><li><a title="Français ‎(fr)‎" href="https://moodle.altspu.ru/mod/quiz/review.php?attempt=612406&amp;cmid=260344&amp;lang=fr"><span aria-hidden="true" class="fa fa-language"></span>Français ‎(fr)‎</a></li></ul></div></li></ul></div><div id="custom_menu_courses" class="custom_menu"><ul class="nav"><li class="dropdown"><a href="https://moodle.altspu.ru/mod/quiz/review.php?attempt=612406&amp;cmid=260344" class="dropdown-toggle" data-toggle="dropdown" title="Мои курсы"><span aria-hidden="true" class="fa fa-briefcase"></span>Мои курсы<span aria-hidden="true" class="fa fa-caret-right"></span></a><div class="dropdown-menu"><ul><li><a title="Личный кабинет" href="https://moodle.altspu.ru/my/index.php"><span><span aria-hidden="true" class="fa fa-home"></span><span> Личный кабинет</span></span></a></li><li><a title="АДP" href="https://moodle.altspu.ru/course/view.php?id=8746"><span><span aria-hidden="true" class="fa fa-graduation-cap"></span>Аналитика данных на Python, магистратура, ДО, 3651д (Тумбаева Н.В.)</span></a></li><li><a title="ИИТиФМО, Учебная практика: НИР" href="https://moodle.altspu.ru/course/view.php?id=7650"><span><span aria-hidden="true" class="fa fa-graduation-cap"></span>ИИТиФМО, Учебная практика: научно-исследовательская работа, Магистратура, 1 курс, Дронова Екатерина Николаевна, 2026-2027</span></a></li><li><a title="Информатика_Тимошенко" href="https://moodle.altspu.ru/course/view.php?id=8860"><span><span aria-hidden="true" class="fa fa-graduation-cap"></span>Информатика, СПО, 1 курс, ДО, Тимошенко Е.Д.</span></a></li><li><a title="ИКТвПД (магистратура)" href="https://moodle.altspu.ru/course/view.php?id=8359"><span><span aria-hidden="true" class="fa fa-graduation-cap"></span>Информационно-коммуникационные технологии в профессиональной деятельности, Магистратура, 1 курс, Дронова Екатерина Николаевна, Архипова Евгения Андреевна, 2026-2027</span></a></li><li><a title="Методы науч. иссл." href="https://moodle.altspu.ru/course/view.php?id=371"><span><span aria-hidden="true" class="fa fa-graduation-cap"></span>Методология и методы научного исследования в образовании, Магистратура, 1 курс, Дронова Екатерина Николаевна, 2026-2027</span></a></li><li><a title="ПДиРЦОК_" href="https://moodle.altspu.ru/course/view.php?id=8742"><span><span aria-hidden="true" class="fa fa-graduation-cap"></span>Педагогический дизайн и разработка цифрового образовательного контента, магистратура, ДО, 3651д  (Тумбаева Н.В., Архипова Е.А.)</span></a></li><li><a title="ПП_М23" href="https://moodle.altspu.ru/course/view.php?id=346"><span><span aria-hidden="true" class="fa fa-graduation-cap"></span>Производственная практика: технологическая (проектно-технологическая) практика, ДО, 1 курс, магистратура, Кошева Д.П.</span></a></li><li><a title="Практика ТЦО" href="https://moodle.altspu.ru/course/view.php?id=8202"><span><span aria-hidden="true" class="fa fa-graduation-cap"></span>СДО Moodle, ДО, Магистратура, 1 курс Архипова Е. А. </span></a></li><li><a title="ТПОП_3651д" href="https://moodle.altspu.ru/course/view.php?id=456"><span><span aria-hidden="true" class="fa fa-graduation-cap"></span>Технологии проектирования образовательного процесса, 3651д, Афонина Марина Викторовна</span></a></li><li><a title="УП магистратура 2026" href="https://moodle.altspu.ru/course/view.php?id=2118"><span><span aria-hidden="true" class="fa fa-graduation-cap"></span>Учебная практика: технологическая (проектно-технологическая) практика, ДО, магистратура 2026, 1 курс, Кошева Д.П.</span></a></li></ul></div></li></ul></div><div id="custom_menu" class="custom_menu"><ul class="nav"><li><a title="Виртуальный лицей" href="http://edu.altspu.ru">Виртуальный лицей</a></li><li><a title="Сайт АлтГПУ" href="http://altspu.ru">Сайт АлтГПУ</a></li><li class="dropdown"><a href="#cm_submenu_3" class="dropdown-toggle" data-toggle="dropdown" title="Ссылки">Ссылки<span aria-hidden="true" class="fa fa-caret-right"></span></a><div class="dropdown-menu"><ul><li><a title=" Центр информатизации" href="http://altspu.ru/it"> Центр информатизации</a></li><li><a title=" Календарь мероприятий" href="http://www.altspu.ru/ci-calendar.html"> Календарь мероприятий</a></li></ul></div></li></ul></div><div id="custom_menu_activitystream" class="custom_menu"><ul class="nav"><li class="dropdown"><a href="https://moodle.altspu.ru/mod/quiz/review.php?attempt=612406&amp;cmid=260344" class="dropdown-toggle" data-toggle="dropdown" title="Этот курс"><span aria-hidden="true" class="fa fa-book"></span>Этот курс<span aria-hidden="true" class="fa fa-caret-right"></span></a><div class="dropdown-menu"><ul><li><a title="Оценки" href="https://moodle.altspu.ru/grade/report/index.php?id=8746"><span aria-hidden="true" class="icon fa fa-list-alt"></span>Оценки</a></li><li><a href="https://moodle.altspu.ru/mod/assign/index.php?id=8746"><img class="icon icon" alt="" aria-hidden="true" src="https://moodle.altspu.ru/theme/image.php/essential/assign/1786336148/icon">Задания</a></li><li><a href="https://moodle.altspu.ru/course/resources.php?id=8746"><img class="icon icon" alt="" aria-hidden="true" src="https://moodle.altspu.ru/theme/image.php/essential/mod_page/1786336148/icon">Ресурсы</a></li><li><a href="https://moodle.altspu.ru/mod/quiz/index.php?id=8746"><img class="icon icon" alt="" aria-hidden="true" src="https://moodle.altspu.ru/theme/image.php/essential/quiz/1786336148/icon">Тесты</a></li><li><a href="https://moodle.altspu.ru/mod/forum/index.php?id=8746"><img class="icon icon" alt="" aria-hidden="true" src="https://moodle.altspu.ru/theme/image.php/essential/forum/1786336148/icon">Форумы</a></li></ul></div></li></ul></div><div class="custom_menu" id="custom_menu_participants"><ul class="nav"><li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="https://moodle.altspu.ru/mod/quiz/review.php?attempt=612406&amp;cmid=260344" title="Участники"><span aria-hidden="true" class="fa fa-users"></span>Участники<span aria-hidden="true" class="fa fa-caret-right"></span></a><div class="dropdown-menu"><ul class="participants"><li><a href="https://moodle.altspu.ru/user/view.php?id=39319&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Анастасия Абрамова" title="Изображение пользователя Анастасия Абрамова">Анастасия Абрамова</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=37521&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Роман Евгеньевич Андреянов" title="Изображение пользователя Роман Евгеньевич Андреянов">Роман Евгеньевич Андреянов</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=32197&amp;course=8746"><img src="https://moodle.altspu.ru/pluginfile.php/501880/user/icon/essential/f2?rev=6759558" class="userpicture" width="14" height="14" alt="Изображение пользователя Евгения Андреевна Архипова" title="Изображение пользователя Евгения Андреевна Архипова">Евгения Андреевна Архипова</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39409&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Игорь Баранов" title="Изображение пользователя Игорь Баранов">Игорь Баранов</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39350&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Егор Бартули" title="Изображение пользователя Егор Бартули">Егор Бартули</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39415&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Никита Богомолов" title="Изображение пользователя Никита Богомолов">Никита Богомолов</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39318&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Кирилл Вакалов" title="Изображение пользователя Кирилл Вакалов">Кирилл Вакалов</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39110&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Дарья Гаргач" title="Изображение пользователя Дарья Гаргач">Дарья Гаргач</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39414&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Александр Гертер" title="Изображение пользователя Александр Гертер">Александр Гертер</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39342&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Михаил Гимазов" title="Изображение пользователя Михаил Гимазов">Михаил Гимазов</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=36336&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Денис Граков" title="Изображение пользователя Денис Граков">Денис Граков</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39354&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Владимир Дербенев" title="Изображение пользователя Владимир Дербенев">Владимир Дербенев</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=37510&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Иван Владимирович Долгов" title="Изображение пользователя Иван Владимирович Долгов">Иван Владимирович Долгов</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39353&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Егор Дубинин" title="Изображение пользователя Егор Дубинин">Егор Дубинин</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39346&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Иван Есенков" title="Изображение пользователя Иван Есенков">Иван Есенков</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=37507&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Эльнур Бахрамович Искендеров" title="Изображение пользователя Эльнур Бахрамович Искендеров">Эльнур Бахрамович Искендеров</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39412&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Азиз Керимов" title="Изображение пользователя Азиз Керимов">Азиз Керимов</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39316&amp;course=8746"><img src="https://moodle.altspu.ru/pluginfile.php/618910/user/icon/essential/f2?rev=9314654" class="userpicture" width="14" height="14" alt="Изображение пользователя Григорий Кокорин" title="Изображение пользователя Григорий Кокорин">Григорий Кокорин</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39349&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Максим Коротченко" title="Изображение пользователя Максим Коротченко">Максим Коротченко</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39321&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Михаил Костылин" title="Изображение пользователя Михаил Костылин">Михаил Костылин</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=37525&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Данил Андреевич Кузнецов" title="Изображение пользователя Данил Андреевич Кузнецов">Данил Андреевич Кузнецов</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39348&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Галина Липатникова" title="Изображение пользователя Галина Липатникова">Галина Липатникова</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39416&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Алексей Лытарь" title="Изображение пользователя Алексей Лытарь">Алексей Лытарь</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39408&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Влад Платонов" title="Изображение пользователя Влад Платонов">Влад Платонов</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=37547&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Дарья Поликарпова" title="Изображение пользователя Дарья Поликарпова">Дарья Поликарпова</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39351&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Андрей Попов" title="Изображение пользователя Андрей Попов">Андрей Попов</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39352&amp;course=8746"><img src="https://moodle.altspu.ru/pluginfile.php/619041/user/icon/essential/f2?rev=8997849" class="userpicture" width="14" height="14" alt="Изображение пользователя Дмитрий Попов" title="Изображение пользователя Дмитрий Попов">Дмитрий Попов</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39317&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Михаил Савкин" title="Изображение пользователя Михаил Савкин">Михаил Савкин</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39347&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Александр Скрипак" title="Изображение пользователя Александр Скрипак">Александр Скрипак</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39413&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Павел Ташлыков" title="Изображение пользователя Павел Ташлыков">Павел Ташлыков</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39320&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Елена Тимошенко" title="Изображение пользователя Елена Тимошенко">Елена Тимошенко</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=1007&amp;course=8746"><img src="https://moodle.altspu.ru/pluginfile.php/3829/user/icon/essential/f2?rev=1" class="userpicture" width="14" height="14" alt="Изображение пользователя Наталья Викторовна Тумбаева" title="Изображение пользователя Наталья Викторовна Тумбаева">Наталья Викторовна Тумбаева</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39322&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Михаил Фотин" title="Изображение пользователя Михаил Фотин">Михаил Фотин</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39410&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Константин Шушаков" title="Изображение пользователя Константин Шушаков">Константин Шушаков</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=38219&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Никита Щербаков" title="Изображение пользователя Никита Щербаков">Никита Щербаков</a></li><li><a href="https://moodle.altspu.ru/user/view.php?id=39411&amp;course=8746"><img src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/u/f2" class="userpicture defaultuserpic" width="14" height="14" alt="Изображение пользователя Михаил Якимов" title="Изображение пользователя Михаил Якимов">Михаил Якимов</a></li></ul><ul><li><a href="https://moodle.altspu.ru/user/index.php?id=8746" title="Go to people"><span aria-hidden="true" class="fa fa-users"></span>Go to people</a></li></ul></div></li></ul></div>                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div id="page-header" class="clearfix logo" style="margin-top: 80px;">
+        <div class="container-fluid">
+            <div class="row-fluid">
+<div class="pull-left logo-container"><a class="logo" href="//moodle.altspu.ru" title="В начало"><img src="//moodle.altspu.ru/pluginfile.php/1/theme_essential/logo/1786336148/aspu_logo.jpg" class="img-responsive" alt="В начало"></a>                </div>
+                                <a class="btn btn-icon collapsed" data-toggle="collapse" data-target="#essentialicons">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </a>
+
+                <div id="essentialicons" class="collapse pull-right">
+                        <div class="pull-right" id="socialnetworks">
+                            <p class="socialheading">Социальные сети</p>
+                            <ul class="socials unstyled">
+                                <li><button type="button" class="socialicon vk" onclick="window.open('https://vk.com/ped_university')" title="ВКонтакте" aria-label="ВКонтакте"><span aria-hidden="true" class="fa fa-vk"></span><span class="sr-only"></span></button></li><li><button type="button" class="socialicon website" onclick="window.open('http://www.altspu.ru/')" title="Веб-сайт" aria-label="Веб-сайт"><span aria-hidden="true" class="fa fa-globe"></span><span class="sr-only"></span></button></li>                            </ul>
+                        </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div id="page" class="container-fluid">
+    <div id="page-top-header" class="clearfix"><div id="page-navbar" class="clearfix row-fluid"><div class="breadcrumb-nav span9"><span class="accesshide" id="navbar-label">Путь к странице</span><nav aria-labelledby="navbar-label"><ul class="breadcrumb style1"><li class="first"><span itemscope="" itemtype="http://data-vocabulary.org/Breadcrumb"><a itemprop="url" href="https://moodle.altspu.ru/"><span itemprop="title">В начало</span></a></span></li><li><span tabindex="0" style="display: inline-block; width: 19px;">Мои курсы</span></li><li><span itemscope="" itemtype="http://data-vocabulary.org/Breadcrumb" style="display: inline-block; width: 19px;"><span style="display: inline-block; width: 19px;"><a itemprop="url" title="Аналитика данных на Python, магистратура, ДО, 3651д (Тумбаева Н.В.)" href="https://moodle.altspu.ru/course/view.php?id=8746" style="width: 553px;"><span itemprop="title" style="display: inline-block; width: 19px;">Аналитика данных на Python, магистратура, ДО, 3651д (Тумбаева Н.В.)</span></a></span></span></li><li><span itemscope="" itemtype="http://data-vocabulary.org/Breadcrumb" style="display: inline-block; width: 19px;"><span style="display: inline-block; width: 19px;"><a itemprop="url" href="https://moodle.altspu.ru/course/view.php?id=8746#section-4" style="width: 867px;"><span itemprop="title" style="display: inline-block; width: 19px;">Описательные статистики. Визуализация данных. Метод главных компонент. Задача кластеризации. Тестирование гипотез. Функции Python для анализа данных /</span></a></span></span></li><li class="last"><span itemscope="" itemtype="http://data-vocabulary.org/Breadcrumb"><a itemprop="url" title="Тест" aria-current="page" href="https://moodle.altspu.ru/mod/quiz/view.php?id=260344"><span itemprop="title">Тест Тестирование гипотез</span></a></span></li></ul></nav></div><nav class="breadcrumb-button span3"></nav></div></div>    <!-- Start Main Regions -->
+    <div id="page-content" class="row-fluid">
+        <div id="main-and-pre" class="span12">
+            <div class="row-fluid" id="yui_3_17_2_1_1798181635524_147">
+                <div id="content" class="span9 pull-right"><section id="region-main"><div class="coursetitle"><div class="page-context-header"><div class="page-header-headings"><h1>Аналитика данных на Python, магистратура, ДО, 3651д (Тумбаева Н.В.)</h1></div></div></div><div class="bor"></div><span class="notifications" id="user-notifications"></span><div role="main" id="yui_3_17_2_1_1798181635524_146"><span id="maincontent"></span><table class="generaltable generalbox quizreviewsummary"><tbody><tr><th class="cell" scope="row">Тест начат</th><td class="cell">Пятница, 25 декабря 2026, 00:17</td></tr><tr><th class="cell" scope="row">Состояние</th><td class="cell">Завершены</td></tr><tr><th class="cell" scope="row">Завершен</th><td class="cell">Пятница, 25 декабря 2026, 00:22</td></tr><tr><th class="cell" scope="row">Прошло времени</th><td class="cell">5 мин. 16 сек.</td></tr><tr><th class="cell" scope="row">Баллы</th><td class="cell">10,00/10,00</td></tr><tr><th class="cell" scope="row">Оценка</th><td class="cell"><b>100,00</b> из 100,00</td></tr></tbody></table><form action="https://moodle.altspu.ru/mod/quiz/review.php?attempt=612406&amp;cmid=260344" method="post" class="questionflagsaveform" autocomplete="off" id="yui_3_17_2_1_1798181635524_135"><div id="yui_3_17_2_1_1798181635524_145"><div id="q1" class="que multichoice deferredfeedback correct"><div class="info"><h3 class="no">Вопрос <span class="qno">1</span></h3><div class="state">Верно</div><div class="grade">Баллов: 1,00 из 1,00</div><div class="questionflag editable" aria-atomic="true" aria-relevant="text" aria-live="assertive" id="yui_3_17_2_1_1798181635524_30"><input type="hidden" name="q702967:1_:flagged" value="0"><input type="hidden" value="qaid=13684112&amp;qubaid=702967&amp;qid=379650&amp;slot=1&amp;checksum=bcb8b16f0fa615c0f41e20024c68c28f&amp;sesskey=Y6rdfE3aso&amp;newstate=" class="questionflagpostdata">
+<input type="hidden" class="questionflagvalue" id="q702967:1_:flaggedcheckbox" name="q702967:1_:flagged" value="0"><input type="image" class="questionflagimage" src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/i/unflagged" title="Отметить этот вопрос флажком, чтобы не забыть о нём" alt="Не отмечено"><span class="questionflagtext" title="Отметить этот вопрос флажком, чтобы не забыть о нём">Отметить вопрос</span></div></div><div class="content" id="yui_3_17_2_1_1798181635524_144"><div class="formulation clearfix" id="yui_3_17_2_1_1798181635524_143"><h4 class="accesshide">Текст вопроса</h4><input type="hidden" name="q702967:1_:sequencecheck" value="3"><div class="qtext">Двухвыборочный t-критерий, обычно предпочтительный по умолчанию и не предполагающий равенства дисперсий, — критерий ... .</div><div class="ablock" id="yui_3_17_2_1_1798181635524_142"><div class="prompt">Выберите один ответ:</div><div class="answer" id="yui_3_17_2_1_1798181635524_141"><div class="r0"><input type="radio" name="q702967:1_answer" disabled="disabled" value="0" id="q702967:1_answer0"><label for="q702967:1_answer0" class="m-l-1"><span class="answernumber"></span>Колмогорова</label> </div>
+<div class="r1"><input type="radio" name="q702967:1_answer" disabled="disabled" value="1" id="q702967:1_answer1"><label for="q702967:1_answer1" class="m-l-1"><span class="answernumber"></span>Фишера</label> </div>
+<div class="r0"><input type="radio" name="q702967:1_answer" disabled="disabled" value="2" id="q702967:1_answer2"><label for="q702967:1_answer2" class="m-l-1"><span class="answernumber"></span>Стьюдента</label> </div>
+<div class="r1 correct" id="yui_3_17_2_1_1798181635524_140"><input type="radio" name="q702967:1_answer" disabled="disabled" value="3" id="q702967:1_answer3" checked="checked"><label for="q702967:1_answer3" class="m-l-1"><span class="answernumber"></span>Уэлча</label> <i class="icon fa fa-check text-success fa-fw " title="Верно" aria-label="Верно" id="yui_3_17_2_1_1798181635524_139"></i></div>
+</div></div></div></div></div><div id="q2" class="que multichoice deferredfeedback correct"><div class="info"><h3 class="no">Вопрос <span class="qno">2</span></h3><div class="state">Верно</div><div class="grade">Баллов: 1,00 из 1,00</div><div class="questionflag editable" aria-atomic="true" aria-relevant="text" aria-live="assertive" id="yui_3_17_2_1_1798181635524_39"><input type="hidden" name="q702967:2_:flagged" value="0"><input type="hidden" value="qaid=13684113&amp;qubaid=702967&amp;qid=379652&amp;slot=2&amp;checksum=108061eccf75a82a977692292033ec51&amp;sesskey=Y6rdfE3aso&amp;newstate=" class="questionflagpostdata">
+<input type="hidden" class="questionflagvalue" id="q702967:2_:flaggedcheckbox" name="q702967:2_:flagged" value="0"><input type="image" class="questionflagimage" src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/i/unflagged" title="Отметить этот вопрос флажком, чтобы не забыть о нём" alt="Не отмечено"><span class="questionflagtext" title="Отметить этот вопрос флажком, чтобы не забыть о нём">Отметить вопрос</span></div></div><div class="content"><div class="formulation clearfix"><h4 class="accesshide">Текст вопроса</h4><input type="hidden" name="q702967:2_:sequencecheck" value="3"><div class="qtext">Равенство средних в трёх и более группах проверяет дисперсионный анализ ... .</div><div class="ablock"><div class="prompt">Выберите один ответ:</div><div class="answer"><div class="r0"><input type="radio" name="q702967:2_answer" disabled="disabled" value="0" id="q702967:2_answer0"><label for="q702967:2_answer0" class="m-l-1"><span class="answernumber"></span>Tukey HSD</label> </div>
+<div class="r1 correct"><input type="radio" name="q702967:2_answer" disabled="disabled" value="1" id="q702967:2_answer1" checked="checked"><label for="q702967:2_answer1" class="m-l-1"><span class="answernumber"></span>ANOVA</label> <i class="icon fa fa-check text-success fa-fw " title="Верно" aria-label="Верно"></i></div>
+<div class="r0"><input type="radio" name="q702967:2_answer" disabled="disabled" value="2" id="q702967:2_answer2"><label for="q702967:2_answer2" class="m-l-1"><span class="answernumber"></span>Фишера</label> </div>
+<div class="r1"><input type="radio" name="q702967:2_answer" disabled="disabled" value="3" id="q702967:2_answer3"><label for="q702967:2_answer3" class="m-l-1"><span class="answernumber"></span>Уилкоксона</label> </div>
+</div></div></div></div></div><div id="q3" class="que multichoice deferredfeedback correct"><div class="info"><h3 class="no">Вопрос <span class="qno">3</span></h3><div class="state">Верно</div><div class="grade">Баллов: 1,00 из 1,00</div><div class="questionflag editable" aria-atomic="true" aria-relevant="text" aria-live="assertive" id="yui_3_17_2_1_1798181635524_48"><input type="hidden" name="q702967:3_:flagged" value="0"><input type="hidden" value="qaid=13684114&amp;qubaid=702967&amp;qid=379655&amp;slot=3&amp;checksum=a609136b1775a84894e729943a32ff90&amp;sesskey=Y6rdfE3aso&amp;newstate=" class="questionflagpostdata">
+<input type="hidden" class="questionflagvalue" id="q702967:3_:flaggedcheckbox" name="q702967:3_:flagged" value="0"><input type="image" class="questionflagimage" src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/i/unflagged" title="Отметить этот вопрос флажком, чтобы не забыть о нём" alt="Не отмечено"><span class="questionflagtext" title="Отметить этот вопрос флажком, чтобы не забыть о нём">Отметить вопрос</span></div></div><div class="content"><div class="formulation clearfix"><h4 class="accesshide">Текст вопроса</h4><input type="hidden" name="q702967:3_:sequencecheck" value="3"><div class="qtext">Непараметрическими критериями, не требующими нормальности, являются ... .</div><div class="ablock"><div class="prompt">Выберите один или несколько ответов:</div><div class="answer"><div class="r0 correct"><input type="checkbox" name="q702967:3_choice0" disabled="disabled" value="1" id="q702967:3_choice0" checked="checked"><label for="q702967:3_choice0" class="m-l-1"><span class="answernumber"></span>критерий Уилкоксона</label> <i class="icon fa fa-check text-success fa-fw " title="Верно" aria-label="Верно"></i></div>
+<div class="r1"><input type="checkbox" name="q702967:3_choice1" disabled="disabled" value="1" id="q702967:3_choice1"><label for="q702967:3_choice1" class="m-l-1"><span class="answernumber"></span>критерий Бартлетта</label> </div>
+<div class="r0"><input type="checkbox" name="q702967:3_choice2" disabled="disabled" value="1" id="q702967:3_choice2"><label for="q702967:3_choice2" class="m-l-1"><span class="answernumber"></span>одновыборочный t-критерий</label> </div>
+<div class="r1 correct"><input type="checkbox" name="q702967:3_choice3" disabled="disabled" value="1" id="q702967:3_choice3" checked="checked"><label for="q702967:3_choice3" class="m-l-1"><span class="answernumber"></span>критерий Манна–Уитни</label> <i class="icon fa fa-check text-success fa-fw " title="Верно" aria-label="Верно"></i></div>
+</div></div></div></div></div><div id="q4" class="que multichoice deferredfeedback correct"><div class="info"><h3 class="no">Вопрос <span class="qno">4</span></h3><div class="state">Верно</div><div class="grade">Баллов: 1,00 из 1,00</div><div class="questionflag editable" aria-atomic="true" aria-relevant="text" aria-live="assertive" id="yui_3_17_2_1_1798181635524_57"><input type="hidden" name="q702967:4_:flagged" value="0"><input type="hidden" value="qaid=13684115&amp;qubaid=702967&amp;qid=379651&amp;slot=4&amp;checksum=818057349c8a19d6b6ad222179143ba5&amp;sesskey=Y6rdfE3aso&amp;newstate=" class="questionflagpostdata">
+<input type="hidden" class="questionflagvalue" id="q702967:4_:flaggedcheckbox" name="q702967:4_:flagged" value="0"><input type="image" class="questionflagimage" src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/i/unflagged" title="Отметить этот вопрос флажком, чтобы не забыть о нём" alt="Не отмечено"><span class="questionflagtext" title="Отметить этот вопрос флажком, чтобы не забыть о нём">Отметить вопрос</span></div></div><div class="content"><div class="formulation clearfix"><h4 class="accesshide">Текст вопроса</h4><input type="hidden" name="q702967:4_:sequencecheck" value="3"><div class="qtext">Для наблюдений «до и после» у одних и тех же объектов используется ... t-критерий.</div><div class="ablock"><div class="prompt">Выберите один ответ:</div><div class="answer"><div class="r0"><input type="radio" name="q702967:4_answer" disabled="disabled" value="0" id="q702967:4_answer0"><label for="q702967:4_answer0" class="m-l-1"><span class="answernumber"></span>одновыборочный</label> </div>
+<div class="r1"><input type="radio" name="q702967:4_answer" disabled="disabled" value="1" id="q702967:4_answer1"><label for="q702967:4_answer1" class="m-l-1"><span class="answernumber"></span>двухвыборочный</label> </div>
+<div class="r0"><input type="radio" name="q702967:4_answer" disabled="disabled" value="2" id="q702967:4_answer2"><label for="q702967:4_answer2" class="m-l-1"><span class="answernumber"></span>односторонний</label> </div>
+<div class="r1 correct"><input type="radio" name="q702967:4_answer" disabled="disabled" value="3" id="q702967:4_answer3" checked="checked"><label for="q702967:4_answer3" class="m-l-1"><span class="answernumber"></span>парный</label> <i class="icon fa fa-check text-success fa-fw " title="Верно" aria-label="Верно"></i></div>
+</div></div></div></div></div><div id="q5" class="que multichoice deferredfeedback correct"><div class="info"><h3 class="no">Вопрос <span class="qno">5</span></h3><div class="state">Верно</div><div class="grade">Баллов: 1,00 из 1,00</div><div class="questionflag editable" aria-atomic="true" aria-relevant="text" aria-live="assertive" id="yui_3_17_2_1_1798181635524_66"><input type="hidden" name="q702967:5_:flagged" value="0"><input type="hidden" value="qaid=13684116&amp;qubaid=702967&amp;qid=379649&amp;slot=5&amp;checksum=23a8453b3b8b9c2fc508cef014983902&amp;sesskey=Y6rdfE3aso&amp;newstate=" class="questionflagpostdata">
+<input type="hidden" class="questionflagvalue" id="q702967:5_:flaggedcheckbox" name="q702967:5_:flagged" value="0"><input type="image" class="questionflagimage" src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/i/unflagged" title="Отметить этот вопрос флажком, чтобы не забыть о нём" alt="Не отмечено"><span class="questionflagtext" title="Отметить этот вопрос флажком, чтобы не забыть о нём">Отметить вопрос</span></div></div><div class="content"><div class="formulation clearfix"><h4 class="accesshide">Текст вопроса</h4><input type="hidden" name="q702967:5_:sequencecheck" value="3"><div class="qtext">Из критериев равенства дисперсий устойчивым к отклонениям от нормальности является критерий ... .</div><div class="ablock"><div class="prompt">Выберите один ответ:</div><div class="answer"><div class="r0 correct"><input type="radio" name="q702967:5_answer" disabled="disabled" value="0" id="q702967:5_answer0" checked="checked"><label for="q702967:5_answer0" class="m-l-1"><span class="answernumber"></span>Левена</label> <i class="icon fa fa-check text-success fa-fw " title="Верно" aria-label="Верно"></i></div>
+<div class="r1"><input type="radio" name="q702967:5_answer" disabled="disabled" value="1" id="q702967:5_answer1"><label for="q702967:5_answer1" class="m-l-1"><span class="answernumber"></span>Шапиро–Уилка</label> </div>
+<div class="r0"><input type="radio" name="q702967:5_answer" disabled="disabled" value="2" id="q702967:5_answer2"><label for="q702967:5_answer2" class="m-l-1"><span class="answernumber"></span>Андерсона–Дарлинга</label> </div>
+<div class="r1"><input type="radio" name="q702967:5_answer" disabled="disabled" value="3" id="q702967:5_answer3"><label for="q702967:5_answer3" class="m-l-1"><span class="answernumber"></span>Бартлетта</label> </div>
+</div></div></div></div></div><div id="q6" class="que match deferredfeedback correct"><div class="info"><h3 class="no">Вопрос <span class="qno">6</span></h3><div class="state">Верно</div><div class="grade">Баллов: 1,00 из 1,00</div><div class="questionflag editable" aria-atomic="true" aria-relevant="text" aria-live="assertive" id="yui_3_17_2_1_1798181635524_75"><input type="hidden" name="q702967:6_:flagged" value="0"><input type="hidden" value="qaid=13684117&amp;qubaid=702967&amp;qid=379661&amp;slot=6&amp;checksum=3acc5c887983a633e7f3d93978cac284&amp;sesskey=Y6rdfE3aso&amp;newstate=" class="questionflagpostdata">
+<input type="hidden" class="questionflagvalue" id="q702967:6_:flaggedcheckbox" name="q702967:6_:flagged" value="0"><input type="image" class="questionflagimage" src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/i/unflagged" title="Отметить этот вопрос флажком, чтобы не забыть о нём" alt="Не отмечено"><span class="questionflagtext" title="Отметить этот вопрос флажком, чтобы не забыть о нём">Отметить вопрос</span></div></div><div class="content"><div class="formulation clearfix"><h4 class="accesshide">Текст вопроса</h4><input type="hidden" name="q702967:6_:sequencecheck" value="3"><div class="qtext">Установите соответствие между методом поправки на множественные сравнения и его особенностью:</div><div class="ablock"><table class="answer"><tbody><tr class="r0"><td class="text">holm</td><td class="control correct"><label class="accesshide" for="menuq702967:6_sub0">Ответ 1</label><select disabled="disabled" class="select custom-select custom-select m-l-1" id="menuq702967:6_sub0" name="q702967:6_sub0"><option value="0">Выберите...</option><option value="1">более консервативный вариант FDR</option><option value="2">самый консервативный</option><option value="3">контролирует ожидаемую долю ложных открытий</option><option selected="selected" value="4">менее консервативный, контролирует FWER</option></select> <i class="icon fa fa-check text-success fa-fw " title="Верно" aria-label="Верно"></i></td></tr><tr class="r1"><td class="text">fdr_bh</td><td class="control correct"><label class="accesshide" for="menuq702967:6_sub1">Ответ 2</label><select disabled="disabled" class="select custom-select custom-select m-l-1" id="menuq702967:6_sub1" name="q702967:6_sub1"><option value="0">Выберите...</option><option value="1">более консервативный вариант FDR</option><option value="2">самый консервативный</option><option selected="selected" value="3">контролирует ожидаемую долю ложных открытий</option><option value="4">менее консервативный, контролирует FWER</option></select> <i class="icon fa fa-check text-success fa-fw " title="Верно" aria-label="Верно"></i></td></tr><tr class="r0"><td class="text">fdr_by</td><td class="control correct"><label class="accesshide" for="menuq702967:6_sub2">Ответ 3</label><select disabled="disabled" class="select custom-select custom-select m-l-1" id="menuq702967:6_sub2" name="q702967:6_sub2"><option value="0">Выберите...</option><option selected="selected" value="1">более консервативный вариант FDR</option><option value="2">самый консервативный</option><option value="3">контролирует ожидаемую долю ложных открытий</option><option value="4">менее консервативный, контролирует FWER</option></select> <i class="icon fa fa-check text-success fa-fw " title="Верно" aria-label="Верно"></i></td></tr><tr class="r1"><td class="text">bonferroni</td><td class="control correct"><label class="accesshide" for="menuq702967:6_sub3">Ответ 4</label><select disabled="disabled" class="select custom-select custom-select m-l-1" id="menuq702967:6_sub3" name="q702967:6_sub3"><option value="0">Выберите...</option><option value="1">более консервативный вариант FDR</option><option selected="selected" value="2">самый консервативный</option><option value="3">контролирует ожидаемую долю ложных открытий</option><option value="4">менее консервативный, контролирует FWER</option></select> <i class="icon fa fa-check text-success fa-fw " title="Верно" aria-label="Верно"></i></td></tr></tbody></table></div></div></div></div><div id="q7" class="que multichoice deferredfeedback correct"><div class="info"><h3 class="no">Вопрос <span class="qno">7</span></h3><div class="state">Верно</div><div class="grade">Баллов: 1,00 из 1,00</div><div class="questionflag editable" aria-atomic="true" aria-relevant="text" aria-live="assertive" id="yui_3_17_2_1_1798181635524_84"><input type="hidden" name="q702967:7_:flagged" value="0"><input type="hidden" value="qaid=13684118&amp;qubaid=702967&amp;qid=379648&amp;slot=7&amp;checksum=f7c454d8a31403996664716a160bfd86&amp;sesskey=Y6rdfE3aso&amp;newstate=" class="questionflagpostdata">
+<input type="hidden" class="questionflagvalue" id="q702967:7_:flaggedcheckbox" name="q702967:7_:flagged" value="0"><input type="image" class="questionflagimage" src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/i/unflagged" title="Отметить этот вопрос флажком, чтобы не забыть о нём" alt="Не отмечено"><span class="questionflagtext" title="Отметить этот вопрос флажком, чтобы не забыть о нём">Отметить вопрос</span></div></div><div class="content"><div class="formulation clearfix"><h4 class="accesshide">Текст вопроса</h4><input type="hidden" name="q702967:7_:sequencecheck" value="3"><div class="qtext">Основной тест нормальности для выборок до нескольких тысяч наблюдений — критерий ... .</div><div class="ablock"><div class="prompt">Выберите один ответ:</div><div class="answer"><div class="r0 correct"><input type="radio" name="q702967:7_answer" disabled="disabled" value="0" id="q702967:7_answer0" checked="checked"><label for="q702967:7_answer0" class="m-l-1"><span class="answernumber"></span>Шапиро–Уилка</label> <i class="icon fa fa-check text-success fa-fw " title="Верно" aria-label="Верно"></i></div>
+<div class="r1"><input type="radio" name="q702967:7_answer" disabled="disabled" value="1" id="q702967:7_answer1"><label for="q702967:7_answer1" class="m-l-1"><span class="answernumber"></span>Левена</label> </div>
+<div class="r0"><input type="radio" name="q702967:7_answer" disabled="disabled" value="2" id="q702967:7_answer2"><label for="q702967:7_answer2" class="m-l-1"><span class="answernumber"></span>Д'Агостино–Пирсона</label> </div>
+<div class="r1"><input type="radio" name="q702967:7_answer" disabled="disabled" value="3" id="q702967:7_answer3"><label for="q702967:7_answer3" class="m-l-1"><span class="answernumber"></span>Лиллиефорса</label> </div>
+</div></div></div></div></div><div id="q8" class="que match deferredfeedback correct"><div class="info"><h3 class="no">Вопрос <span class="qno">8</span></h3><div class="state">Верно</div><div class="grade">Баллов: 1,00 из 1,00</div><div class="questionflag editable" aria-atomic="true" aria-relevant="text" aria-live="assertive" id="yui_3_17_2_1_1798181635524_93"><input type="hidden" name="q702967:8_:flagged" value="0"><input type="hidden" value="qaid=13684119&amp;qubaid=702967&amp;qid=379662&amp;slot=8&amp;checksum=ee73517f564790cd1062fa90277635c8&amp;sesskey=Y6rdfE3aso&amp;newstate=" class="questionflagpostdata">
+<input type="hidden" class="questionflagvalue" id="q702967:8_:flaggedcheckbox" name="q702967:8_:flagged" value="0"><input type="image" class="questionflagimage" src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/i/unflagged" title="Отметить этот вопрос флажком, чтобы не забыть о нём" alt="Не отмечено"><span class="questionflagtext" title="Отметить этот вопрос флажком, чтобы не забыть о нём">Отметить вопрос</span></div></div><div class="content"><div class="formulation clearfix"><h4 class="accesshide">Текст вопроса</h4><input type="hidden" name="q702967:8_:sequencecheck" value="3"><div class="qtext">Установите правильную последовательность этапов грамотной проверки гипотез:</div><div class="ablock"><table class="answer"><tbody><tr class="r0"><td class="text">сделать содержательный вывод с оговорками</td><td class="control correct"><label class="accesshide" for="menuq702967:8_sub0">Ответ 1</label><select disabled="disabled" class="select custom-select custom-select m-l-1" id="menuq702967:8_sub0" name="q702967:8_sub0"><option value="0">Выберите...</option><option value="1">1</option><option value="2">5</option><option value="3">4</option><option value="4">3</option><option value="5">2</option><option selected="selected" value="6">6</option></select> <i class="icon fa fa-check text-success fa-fw " title="Верно" aria-label="Верно"></i></td></tr><tr class="r1"><td class="text">собрать данные</td><td class="control correct"><label class="accesshide" for="menuq702967:8_sub1">Ответ 2</label><select disabled="disabled" class="select custom-select custom-select m-l-1" id="menuq702967:8_sub1" name="q702967:8_sub1"><option value="0">Выберите...</option><option value="1">1</option><option selected="selected" value="2">5</option><option value="3">4</option><option value="4">3</option><option value="5">2</option><option value="6">6</option></select> <i class="icon fa fa-check text-success fa-fw " title="Верно" aria-label="Верно"></i></td></tr><tr class="r0"><td class="text">выбрать уровень значимости</td><td class="control correct"><label class="accesshide" for="menuq702967:8_sub2">Ответ 3</label><select disabled="disabled" class="select custom-select custom-select m-l-1" id="menuq702967:8_sub2" name="q702967:8_sub2"><option value="0">Выберите...</option><option value="1">1</option><option value="2">5</option><option value="3">4</option><option selected="selected" value="4">3</option><option value="5">2</option><option value="6">6</option></select> <i class="icon fa fa-check text-success fa-fw " title="Верно" aria-label="Верно"></i></td></tr><tr class="r1"><td class="text">сформулировать исследовательский вопрос</td><td class="control correct"><label class="accesshide" for="menuq702967:8_sub3">Ответ 4</label><select disabled="disabled" class="select custom-select custom-select m-l-1" id="menuq702967:8_sub3" name="q702967:8_sub3"><option value="0">Выберите...</option><option selected="selected" value="1">1</option><option value="2">5</option><option value="3">4</option><option value="4">3</option><option value="5">2</option><option value="6">6</option></select> <i class="icon fa fa-check text-success fa-fw " title="Верно" aria-label="Верно"></i></td></tr><tr class="r0"><td class="text">определить необходимый размер выборки или оценить мощность</td><td class="control correct"><label class="accesshide" for="menuq702967:8_sub4">Ответ 5</label><select disabled="disabled" class="select custom-select custom-select m-l-1" id="menuq702967:8_sub4" name="q702967:8_sub4"><option value="0">Выберите...</option><option value="1">1</option><option value="2">5</option><option selected="selected" value="3">4</option><option value="4">3</option><option value="5">2</option><option value="6">6</option></select> <i class="icon fa fa-check text-success fa-fw " title="Верно" aria-label="Верно"></i></td></tr><tr class="r1"><td class="text">сформулировать нулевую и альтернативную гипотезы до анализа данных</td><td class="control correct"><label class="accesshide" for="menuq702967:8_sub5">Ответ 6</label><select disabled="disabled" class="select custom-select custom-select m-l-1" id="menuq702967:8_sub5" name="q702967:8_sub5"><option value="0">Выберите...</option><option value="1">1</option><option value="2">5</option><option value="3">4</option><option value="4">3</option><option selected="selected" value="5">2</option><option value="6">6</option></select> <i class="icon fa fa-check text-success fa-fw " title="Верно" aria-label="Верно"></i></td></tr></tbody></table></div></div></div></div><div id="q9" class="que multichoice deferredfeedback correct"><div class="info"><h3 class="no">Вопрос <span class="qno">9</span></h3><div class="state">Верно</div><div class="grade">Баллов: 1,00 из 1,00</div><div class="questionflag editable" aria-atomic="true" aria-relevant="text" aria-live="assertive" id="yui_3_17_2_1_1798181635524_102"><input type="hidden" name="q702967:9_:flagged" value="0"><input type="hidden" value="qaid=13684120&amp;qubaid=702967&amp;qid=379654&amp;slot=9&amp;checksum=92296070021d586f3ee9ddfea44597ff&amp;sesskey=Y6rdfE3aso&amp;newstate=" class="questionflagpostdata">
+<input type="hidden" class="questionflagvalue" id="q702967:9_:flaggedcheckbox" name="q702967:9_:flagged" value="0"><input type="image" class="questionflagimage" src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/i/unflagged" title="Отметить этот вопрос флажком, чтобы не забыть о нём" alt="Не отмечено"><span class="questionflagtext" title="Отметить этот вопрос флажком, чтобы не забыть о нём">Отметить вопрос</span></div></div><div class="content"><div class="formulation clearfix"><h4 class="accesshide">Текст вопроса</h4><input type="hidden" name="q702967:9_:sequencecheck" value="3"><div class="qtext">Для таблиц 2×2 с малыми частотами лучше использовать точный критерий ... .</div><div class="ablock"><div class="prompt">Выберите один ответ:</div><div class="answer"><div class="r0"><input type="radio" name="q702967:9_answer" disabled="disabled" value="0" id="q702967:9_answer0"><label for="q702967:9_answer0" class="m-l-1"><span class="answernumber"></span>Левена</label> </div>
+<div class="r1"><input type="radio" name="q702967:9_answer" disabled="disabled" value="1" id="q702967:9_answer1"><label for="q702967:9_answer1" class="m-l-1"><span class="answernumber"></span>Бонферрони</label> </div>
+<div class="r0 correct"><input type="radio" name="q702967:9_answer" disabled="disabled" value="2" id="q702967:9_answer2" checked="checked"><label for="q702967:9_answer2" class="m-l-1"><span class="answernumber"></span>Фишера</label> <i class="icon fa fa-check text-success fa-fw " title="Верно" aria-label="Верно"></i></div>
+<div class="r1"><input type="radio" name="q702967:9_answer" disabled="disabled" value="3" id="q702967:9_answer3"><label for="q702967:9_answer3" class="m-l-1"><span class="answernumber"></span>Стьюдента</label> </div>
+</div></div></div></div></div><div id="q10" class="que truefalse deferredfeedback correct"><div class="info"><h3 class="no">Вопрос <span class="qno">10</span></h3><div class="state">Верно</div><div class="grade">Баллов: 1,00 из 1,00</div><div class="questionflag editable" aria-atomic="true" aria-relevant="text" aria-live="assertive" id="yui_3_17_2_1_1798181635524_111"><input type="hidden" name="q702967:10_:flagged" value="0"><input type="hidden" value="qaid=13684121&amp;qubaid=702967&amp;qid=379665&amp;slot=10&amp;checksum=0e049c8f87e12a51770cb3e5321bb6f0&amp;sesskey=Y6rdfE3aso&amp;newstate=" class="questionflagpostdata">
+<input type="hidden" class="questionflagvalue" id="q702967:10_:flaggedcheckbox" name="q702967:10_:flagged" value="0"><input type="image" class="questionflagimage" src="https://moodle.altspu.ru/theme/image.php/essential/core/1786336148/i/unflagged" title="Отметить этот вопрос флажком, чтобы не забыть о нём" alt="Не отмечено"><span class="questionflagtext" title="Отметить этот вопрос флажком, чтобы не забыть о нём">Отметить вопрос</span></div></div><div class="content"><div class="formulation clearfix"><h4 class="accesshide">Текст вопроса</h4><input type="hidden" name="q702967:10_:sequencecheck" value="3"><div class="qtext">Если p-value меньше уровня значимости, нулевая гипотеза не отклоняется.</div><div class="ablock"><div class="prompt">Выберите один ответ:</div><div class="answer"><div class="r0"><input type="radio" name="q702967:10_answer" value="1" id="q702967:10_answertrue" disabled="disabled"><label for="q702967:10_answertrue" class="m-l-1">Верно</label> </div><div class="r1 correct"><input type="radio" name="q702967:10_answer" value="0" id="q702967:10_answerfalse" disabled="disabled" checked="checked"><label for="q702967:10_answerfalse" class="m-l-1">Неверно</label> <i class="icon fa fa-check text-success fa-fw " title="Верно" aria-label="Верно"></i></div></div></div></div></div></div><input type="hidden" name="sesskey" value="Y6rdfE3aso"><div class="submitbtns"></div></div></form><div class="submitbtns"><a class="mod_quiz-next-nav" href="https://moodle.altspu.ru/mod/quiz/view.php?id=260344">Закончить обзор</a></div></div><div id="activitynavigation"><div class="m-t-2 m-b-1 activity-navigation">
+<div class="row-fluid rtl-compatible">
+    <div class="span4">        <div class="pull-left">
+                <a href="https://moodle.altspu.ru/mod/resource/view.php?id=257065&amp;forceview=1" id="prev-activity-link" class="btn btn-link" title="2. Корреляции">◄ 2. Корреляции</a>
+
+        </div>
+</div>
+    <div class="span4">        <div class="mdl-align">
+            <div class="urlselect">
+    <form method="post" action="https://moodle.altspu.ru/course/jumpto.php" class="form-inline" id="url_select_f6b2e1301ac4be6">
+        <input type="hidden" name="sesskey" value="Y6rdfE3aso">
+            <label for="jump-to-activity" class="sr-only">
+                Перейти на...
+            </label>
+        <select id="jump-to-activity" class="custom-select urlselect" name="jump">
+                    <option value="" selected="">Перейти на...</option>
+                    <option value="/mod/forum/view.php?id=252426&amp;forceview=1">Объявления</option>
+                    <option value="/mod/resource/view.php?id=252453&amp;forceview=1">Рабочая программа 2026-2027ПвО44 04 01-2026 plxАналитика данных на Python</option>
+                    <option value="/mod/page/view.php?id=252482&amp;forceview=1">Полезные ссылки, курсы по программированию (дополнительно)</option>
+                    <option value="/mod/url/view.php?id=260154&amp;forceview=1">Технологическая карта (просмотр, новая, Яндекс Диск)</option>
+                    <option value="/mod/resource/view.php?id=256950&amp;forceview=1">Подгруппы 3651д</option>
+                    <option value="/mod/url/view.php?id=257227&amp;forceview=1">Ссылка для подключения (30.10.2026, 31.10.2026) - https://webinar.altspu.ru/rooms/mvt-h5a-swn-vfd/join</option>
+                    <option value="/mod/url/view.php?id=258290&amp;forceview=1">Ссылка для подключения, 19.11.2026  - https://telemost.yandex.ru/j/85552948826829</option>
+                    <option value="/mod/url/view.php?id=260006&amp;forceview=1">Ссылка для подключения, 17.12.2026  - https://telemost.yandex.ru/j/85552948826829</option>
+                    <option value="/mod/url/view.php?id=253540&amp;forceview=1">Лекция. ИТ в РФ, Основные понятия анализа данных._pptx (02.09.2026)</option>
+                    <option value="/mod/url/view.php?id=253535&amp;forceview=1">Лекция 1. Основные понятия анализа данных (02.09.2026)</option>
+                    <option value="/mod/quiz/view.php?id=260244&amp;forceview=1">Тест. Основы анализа данных</option>
+                    <option value="/mod/url/view.php?id=253536&amp;forceview=1">Лекция 2. Предварительная обработка данных (09.09.2026)</option>
+                    <option value="/mod/quiz/view.php?id=260245&amp;forceview=1">Тест. Предварительная обработка данных</option>
+                    <option value="/mod/url/view.php?id=253541&amp;forceview=1">Лекция 3. Языки программирования (09.09.2026)</option>
+                    <option value="/mod/resource/view.php?id=252712&amp;forceview=1">Первый ноутбук</option>
+                    <option value="/mod/resource/view.php?id=252486&amp;forceview=1">Лекция 4. Основы программирования в Python. Синтаксис Python (09.09.2026)</option>
+                    <option value="/mod/assign/view.php?id=252487&amp;forceview=1">Задание 1. Арифметические операции (17.09.2026)</option>
+                    <option value="/mod/assign/view.php?id=252488&amp;forceview=1">Задание 2. Базовые конструкции (17.09.2026)</option>
+                    <option value="/mod/assign/view.php?id=252489&amp;forceview=1">Задание 3. Базовые структуры (17.09.2026)</option>
+                    <option value="/mod/quiz/view.php?id=252529&amp;forceview=1">Тест 1 Основы в Python (16.09.2026)</option>
+                    <option value="/mod/url/view.php?id=252531&amp;forceview=1">Установка, среды программирования</option>
+                    <option value="/mod/url/view.php?id=252536&amp;forceview=1">Jupyter Notebook: что это за программа и для чего она нужна</option>
+                    <option value="/mod/url/view.php?id=252537&amp;forceview=1">Питон, панды и анаконда: что внутри у Jupyter Notebook</option>
+                    <option value="/mod/resource/view.php?id=252496&amp;forceview=1">Лекция 5. Pandas (16.09.2026)</option>
+                    <option value="/mod/quiz/view.php?id=253989&amp;forceview=1">Тест Pandas (16.09.2026)</option>
+                    <option value="/mod/assign/view.php?id=252533&amp;forceview=1">Задание 5. Библиотека Pandas (24.09.2026)</option>
+                    <option value="/mod/resource/view.php?id=252494&amp;forceview=1">Лекция 5. Numpy (16.09.2026)</option>
+                    <option value="/mod/assign/view.php?id=252491&amp;forceview=1">Задание 6. Библиотека Numpy (24.09.2026)</option>
+                    <option value="/mod/quiz/view.php?id=260328&amp;forceview=1">Тест Numpy</option>
+                    <option value="/mod/assign/view.php?id=254115&amp;forceview=1">Задание 7. Исследовательский анализ данных (01.10.2026)</option>
+                    <option value="/mod/resource/view.php?id=254052&amp;forceview=1">1. Исследовательский анализ данных</option>
+                    <option value="/mod/resource/view.php?id=254053&amp;forceview=1">1_data.csv</option>
+                    <option value="/mod/assign/view.php?id=254199&amp;forceview=1">Задание 8. Titanic: предобработка данных (01.10.2026)</option>
+                    <option value="/mod/resource/view.php?id=254222&amp;forceview=1">Титаник 1. Предобработка данных</option>
+                    <option value="/mod/url/view.php?id=254200&amp;forceview=1">Datasets</option>
+                    <option value="/mod/assign/view.php?id=255402&amp;forceview=1">Задание 9. Знакомство с датасетами (08.10.2026)</option>
+                    <option value="/mod/resource/view.php?id=255401&amp;forceview=1">Задание 9. Знакомство с датасетами</option>
+                    <option value="/mod/assign/view.php?id=256002&amp;forceview=1">Задание 10. Обработка и визуализация данных с помощью AI-ассистента (14.10.2026)</option>
+                    <option value="/mod/url/view.php?id=252481&amp;forceview=1">Сбор и анализ данных в Python (курс на openedu.ru)</option>
+                    <option value="/mod/resource/view.php?id=254118&amp;forceview=1">Лекция 7. Основы статистики. Описательные статистики</option>
+                    <option value="/mod/resource/view.php?id=254112&amp;forceview=1">7. Визуализация данных, виды графиков, библиотеки (самостоятельно)</option>
+                    <option value="/mod/resource/view.php?id=254107&amp;forceview=1">Лекция 7. Описательные статистики, визуализация (динозавр).ipy</option>
+                    <option value="/mod/resource/view.php?id=254054&amp;forceview=1">Лекция 7. Описательные статистики, визуализация (динозавр)</option>
+                    <option value="/mod/page/view.php?id=255835&amp;forceview=1">Открытые данные и датасеты</option>
+                    <option value="/mod/url/view.php?id=254106&amp;forceview=1">Datasets</option>
+                    <option value="/mod/resource/view.php?id=254085&amp;forceview=1">Визуализация (сложный, самостоятельно)</option>
+                    <option value="/mod/resource/view.php?id=254193&amp;forceview=1">Визуализация (простой, подробно, с описанием).ipynb - C</option>
+                    <option value="/mod/resource/view.php?id=254194&amp;forceview=1">Визуализация (простой, подробно, с описанием)</option>
+                    <option value="/mod/assign/view.php?id=255400&amp;forceview=1">Лабораторная 1. Визуализация данных (14.10.2026)</option>
+                    <option value="/mod/resource/view.php?id=254661&amp;forceview=1">Лабораторная Визуализация данных</option>
+                    <option value="/mod/quiz/view.php?id=260329&amp;forceview=1">Тест Визуализация данных</option>
+                    <option value="/mod/resource/view.php?id=256377&amp;forceview=1">Лекция 8. Метод главных компонент</option>
+                    <option value="/mod/resource/view.php?id=254657&amp;forceview=1">Метод главных компонент (ноутбук)</option>
+                    <option value="/mod/resource/view.php?id=254659&amp;forceview=1">Метод главных компонент</option>
+                    <option value="/mod/assign/view.php?id=255398&amp;forceview=1">Лабораторная 2. Метод главных компонент (PCA) (21.10.2026)</option>
+                    <option value="/mod/resource/view.php?id=255403&amp;forceview=1">Лабораторная Метод главных компонент</option>
+                    <option value="/mod/quiz/view.php?id=260330&amp;forceview=1">Тест Метод главных компонент</option>
+                    <option value="/mod/url/view.php?id=255212&amp;forceview=1">Кластеризация (https://scikit-learn.ru)</option>
+                    <option value="/mod/resource/view.php?id=256379&amp;forceview=1">Лекция 9. Кластеризация (7.10.2026)</option>
+                    <option value="/mod/assign/view.php?id=256382&amp;forceview=1">Лабораторная 3. Кластеризация данных (21.10.2026, 28.10.2026)</option>
+                    <option value="/mod/resource/view.php?id=256384&amp;forceview=1">Кластеризация. Вариант 1</option>
+                    <option value="/mod/resource/view.php?id=256383&amp;forceview=1">Лабораторная. Кластеризация данных</option>
+                    <option value="/mod/quiz/view.php?id=260331&amp;forceview=1">Тест Кластеризация данных</option>
+                    <option value="/mod/resource/view.php?id=256381&amp;forceview=1">10. Тестирование гипотез. Функции Python для анализа данных (для самостоятельной работы, обязательно)</option>
+                    <option value="/mod/assign/view.php?id=257056&amp;forceview=1">Лабораторная 4. Функции Python для анализа данных (28.10.2026, 30.10.2026)</option>
+                    <option value="/mod/resource/view.php?id=257060&amp;forceview=1">Корреляции</option>
+                    <option value="/mod/resource/view.php?id=257065&amp;forceview=1">2. Корреляции</option>
+                    <option value="/mod/assign/view.php?id=257068&amp;forceview=1">Итоговое задание. Вариант 1 (для начинающих)</option>
+                    <option value="/mod/resource/view.php?id=257067&amp;forceview=1">Обработка больших данных</option>
+                    <option value="/mod/resource/view.php?id=254026&amp;forceview=1">Гайд-по-AI-аналитике-от-Product-Lab</option>
+        </select>
+            <noscript>
+                <input type="submit" class="btn btn-secondary ml-1" value="Применить">
+            </noscript>
+    </form>
+</div>
+
+        </div>
+</div>
+    <div class="span4">        <div class="pull-right">
+                <a href="https://moodle.altspu.ru/mod/assign/view.php?id=257068&amp;forceview=1" id="next-activity-link" class="btn btn-link" title="Итоговое задание. Вариант 1 (для начинающих)">Итоговое задание. Вариант 1 (для начинающих) ►</a>
+
+        </div>
+</div>
+</div>
+</div></div><div class="row-fluid"><div class="span12 text-center footer-rts"><a href="https://moodle.altspu.ru/course/view.php?id=8746&amp;sesskey=Y6rdfE3aso#section-4" class="btn btn-default" title="Вернуться в раздел Описательные ст...">Вернуться в раздел Описательные ст...<span aria-hidden="true" class="fa-fw fa fa-sign-in"></span></a></div></div></section></div><aside id="block-region-side-pre" class="span3 desktop-first-column block-region" data-blockregion="side-pre" data-droptarget="1"><a class="skip skip-block" id="fsb-1" href="#sb-1">Пропустить Навигация по тесту</a><div class="block block_fake" id="mod_quiz_navblock" role="navigation" aria-labelledby="mod_quiz_navblock_title" data-block="_fake"><div class="header"><div class="title"><div class="block_action"></div><span aria-hidden="true" class="fa fa-navicon"></span><h2><span id="mod_quiz_navblock_title">Навигация по тесту</span></h2></div></div><div class="content"><div class="qn_buttons clearfix allquestionsononepage"><a class="qnbutton correct free btn btn-secondary thispage" id="quiznavbutton1" title="Верно" data-quiz-page="0" href="#"><span class="thispageholder"></span><span class="trafficlight"></span><span class="accesshide">Вопрос </span>1<span class="accesshide"> Эта страница <span class="flagstate"></span></span></a><a class="qnbutton correct free btn btn-secondary thispage" id="quiznavbutton2" title="Верно" data-quiz-page="0" href="#q2"><span class="thispageholder"></span><span class="trafficlight"></span><span class="accesshide">Вопрос </span>2<span class="accesshide"> Эта страница <span class="flagstate"></span></span></a><a class="qnbutton correct free btn btn-secondary thispage" id="quiznavbutton3" title="Верно" data-quiz-page="0" href="#q3"><span class="thispageholder"></span><span class="trafficlight"></span><span class="accesshide">Вопрос </span>3<span class="accesshide"> Эта страница <span class="flagstate"></span></span></a><a class="qnbutton correct free btn btn-secondary thispage" id="quiznavbutton4" title="Верно" data-quiz-page="0" href="#q4"><span class="thispageholder"></span><span class="trafficlight"></span><span class="accesshide">Вопрос </span>4<span class="accesshide"> Эта страница <span class="flagstate"></span></span></a><a class="qnbutton correct free btn btn-secondary thispage" id="quiznavbutton5" title="Верно" data-quiz-page="0" href="#q5"><span class="thispageholder"></span><span class="trafficlight"></span><span class="accesshide">Вопрос </span>5<span class="accesshide"> Эта страница <span class="flagstate"></span></span></a><a class="qnbutton correct free btn btn-secondary thispage" id="quiznavbutton6" title="Верно" data-quiz-page="0" href="#q6"><span class="thispageholder"></span><span class="trafficlight"></span><span class="accesshide">Вопрос </span>6<span class="accesshide"> Эта страница <span class="flagstate"></span></span></a><a class="qnbutton correct free btn btn-secondary thispage" id="quiznavbutton7" title="Верно" data-quiz-page="0" href="#q7"><span class="thispageholder"></span><span class="trafficlight"></span><span class="accesshide">Вопрос </span>7<span class="accesshide"> Эта страница <span class="flagstate"></span></span></a><a class="qnbutton correct free btn btn-secondary thispage" id="quiznavbutton8" title="Верно" data-quiz-page="0" href="#q8"><span class="thispageholder"></span><span class="trafficlight"></span><span class="accesshide">Вопрос </span>8<span class="accesshide"> Эта страница <span class="flagstate"></span></span></a><a class="qnbutton correct free btn btn-secondary thispage" id="quiznavbutton9" title="Верно" data-quiz-page="0" href="#q9"><span class="thispageholder"></span><span class="trafficlight"></span><span class="accesshide">Вопрос </span>9<span class="accesshide"> Эта страница <span class="flagstate"></span></span></a><a class="qnbutton correct free btn btn-secondary thispage" id="quiznavbutton10" title="Верно" data-quiz-page="0" href="#q10"><span class="thispageholder"></span><span class="trafficlight"></span><span class="accesshide">Вопрос </span>10<span class="accesshide"> Эта страница <span class="flagstate"></span></span></a></div><div class="othernav"><a class="mod_quiz-next-nav" href="https://moodle.altspu.ru/mod/quiz/view.php?id=260344">Закончить обзор</a></div></div></div><span class="skip-block-to" id="sb-1"></span></aside>            </div>
+                    </div>
+    </div>
+    <!-- End Main Regions -->
+    <div id="message-drawer-6b2e1301ba0d66b2e1301ac4be7" class="message-drawer bg-light hidden modal essential-message-drawer" aria-expanded="false" aria-hidden="true" data-region="message-drawer" role="region">
+    <div class="p-2 border-bottom bg-secondary modal-header">
+        Сообщения
+        <a id="message-drawer-close-6b2e1301ba0d66b2e1301ac4be7" class="pull-right" href="#">
+            <i class="icon fa fa-window-close fa-fw " title="Сообщения" aria-label="Сообщения"></i>
+        </a>
+    </div>
+    <div class="header-container position-relative modal-body" data-region="header-container">
+        <div class="hidden border-bottom px-2 py-3" aria-hidden="true" data-region="view-contacts">
+            <div class="d-flex align-items-center">
+                <div class="align-self-stretch">
+                    <a class="h-100 d-flex align-items-center mr-2" href="#" data-route-back="" role="button">
+                        <span class="dir-rtl-hide"><i class="icon fa fa-chevron-left fa-fw " aria-hidden="true"></i></span>
+                        <span class="dir-ltr-hide"><i class="icon fa fa-chevron-right fa-fw " aria-hidden="true"></i></span>                    </a>
+                </div>
+                <div>
+                    Собеседники
+                </div>
+                <div class="ml-auto">
+                    <a href="#" data-route="view-search" role="button" aria-label="Поиск">
+                        <i class="icon fa fa-search fa-fw " aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </div>        
+        <div class="hidden bg-white position-relative border-bottom px-2 py-2" aria-hidden="true" data-region="view-conversation">
+            <div class="hidden" data-region="header-content"></div>
+            <div class="hidden" data-region="header-edit-mode">
+                
+                <div class="d-flex p-2 align-items-center">
+                    Выбранные сообщения:
+                    <span class="ml-1" data-region="message-selected-court">1</span>
+                    <button type="button" class="ml-auto close" aria-label="Отменить выбор сообщения" data-action="cancel-edit-mode">
+                            <span aria-hidden="true">×</span>
+                    </button>
+                </div>
+            </div>
+            <div data-region="header-placeholder">
+                <div class="d-flex">
+                    <div class="align-self-stretch">
+                        <a class="h-100 mr-2 d-flex align-items-center" href="#" data-route-back="" role="button">
+                            <span class="dir-rtl-hide"><i class="icon fa fa-chevron-left fa-fw " aria-hidden="true"></i></span>
+                            <span class="dir-ltr-hide"><i class="icon fa fa-chevron-right fa-fw " aria-hidden="true"></i></span>                        </a>
+                    </div>
+                    <div class="ml-2 rounded-circle bg-pulse-grey align-self-center" style="height: 38px; width: 38px">
+                    </div>
+                    <div class="ml-2 " style="flex: 1">
+                        <div class="mt-1 bg-pulse-grey w-75" style="height: 16px;">
+                        </div>
+                    </div>
+                    <div class="ml-2 bg-pulse-grey align-self-center" style="height: 16px; width: 20px">
+                    </div>
+                </div>
+            </div>
+            <div class="hidden position-absolute" data-region="confirm-dialogue-container" style="top: 0; bottom: -1px; right: 0; left: 0; background: rgba(0,0,0,0.3);"></div>
+        </div>        <div class="border-bottom px-2 py-3" aria-hidden="false" data-region="view-overview">
+            <div class="d-flex align-items-center">
+                <div class="input-prepend d-flex flex-grow m-0">
+                    <span class="add-on bg-white pr-0">
+                        <i class="icon fa fa-search fa-fw " aria-hidden="true"></i>
+                    </span>
+                    <input type="text" class="form-control border-left-0 searchinput" placeholder="Поиск" aria-label="Поиск" data-region="view-overview-search-input">
+                </div>
+                <div class="ml-2">
+                    <a href="#" data-route="view-settings" data-route-param="39350" aria-label="Настройки" role="button">
+                        <i class="icon fa fa-cog fa-fw " aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="text-right mt-3">
+                <a href="#" data-route="view-contacts" role="button">
+                    <i class="icon fa fa-user fa-fw " aria-hidden="true"></i>
+                    Собеседники
+                    <span class="badge bg-primary ml-2 hidden" data-region="contact-request-count" aria-label="Ожидающих запросов на добавление в собеседники: 0">
+                        0
+                    </span>
+                </a>
+            </div>
+        </div>
+        
+        <div class="hidden border-bottom px-2 py-3 view-search" aria-hidden="true" data-region="view-search">
+            <div class="d-flex align-items-center">
+                <a class="mr-2 align-self-stretch d-flex align-items-center" href="#" data-route-back="" data-action="cancel-search" role="button">
+                    <span class="dir-rtl-hide"><i class="icon fa fa-chevron-left fa-fw " aria-hidden="true"></i></span>
+                    <span class="dir-ltr-hide"><i class="icon fa fa-chevron-right fa-fw " aria-hidden="true"></i></span>                </a>
+                <div class="input-append m-0 d-flex flex-grow">
+                    <input type="text" class="form-control border-right-0 searchinput" placeholder="Поиск" aria-label="Поиск" data-region="search-input">
+                    <button class="btn m-0" type="button" data-action="search" aria-label="Поиск">
+                        <span data-region="search-icon-container">
+                            <i class="icon fa fa-search fa-fw " aria-hidden="true"></i>
+                        </span>
+                        <span class="hidden" data-region="loading-icon-container">
+                            <span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>        
+        <div class="hidden border-bottom px-2 py-3" aria-hidden="true" data-region="view-settings">
+            <div class="d-flex align-items-center">
+                <div class="align-self-stretch">
+                    <a class="h-100 d-flex mr-2 align-items-center" href="#" data-route-back="" role="button">
+                        <span class="dir-rtl-hide"><i class="icon fa fa-chevron-left fa-fw " aria-hidden="true"></i></span>
+                        <span class="dir-ltr-hide"><i class="icon fa fa-chevron-right fa-fw " aria-hidden="true"></i></span>                    </a>
+                </div>
+                <div>
+                    Настройки
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="body-container position-relative modal-body" data-region="body-container">
+        
+        <div class="hidden" data-region="view-contact" aria-hidden="true">
+            <div class="p-2 pt-3" data-region="content-container"></div>
+        </div>        <div class="hidden h-100" aria-hidden="true" data-region="view-contacts" data-user-id="39350">
+            <div class="d-flex flex-column h-100">
+                <div class="p-3 border-bottom">
+                    <ul class="nav nav-pills d-flex m-0" role="tablist">
+                        <li class="nav-item w-50 align-self-stretch text-center active">
+                            <a id="contacts-tab-6b2e1301ba0d66b2e1301ac4be7" class="nav-link" href="#contacts-tab-panel-6b2e1301ba0d66b2e1301ac4be7" data-toggle="tab" data-action="show-contacts-section" role="tab" aria-controls="contacts-tab-panel-6b2e1301ba0d66b2e1301ac4be7" aria-selected="true">
+                                Собеседники
+                            </a>
+                        </li>
+                        <li class="nav-item w-50 text-center">
+                            <a id="requests-tab-6b2e1301ba0d66b2e1301ac4be7" class="nav-link" href="#requests-tab-panel-6b2e1301ba0d66b2e1301ac4be7" data-toggle="tab" data-action="show-requests-section" role="tab" aria-controls="requests-tab-panel-6b2e1301ba0d66b2e1301ac4be7" aria-selected="false">
+                                Запросы
+                                <span class="badge bg-primary ml-2 hidden" data-region="contact-request-count" aria-label="Ожидающих запросов на добавление в собеседники: 0">
+                                    0
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="tab-content d-flex flex-column h-100">
+                            <div class="tab-pane fade in active h-100" style="overflow-y: auto" aria-live="polite" data-region="lazy-load-list" data-user-id="39350" id="contacts-tab-panel-6b2e1301ba0d66b2e1301ac4be7" data-section="contacts" role="tabpanel" aria-labelledby="contacts-tab-6b2e1301ba0d66b2e1301ac4be7">
+            <div class="onepix">
+            </div>
+            
+            <div class="hidden text-center p-2" data-region="empty-message-container">
+                Нет контактов
+            </div>
+            <div class="hidden list-group" data-region="content-container">
+                
+            </div>
+            <div class="list-group" data-region="placeholder-container">
+                
+            </div>
+            <div class="w-100 text-center p-3 hidden" data-region="loading-icon-container">
+                <span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+            </div>
+        </div>
+        
+                            <div class="tab-pane fade h-100" style="overflow-y: auto" aria-live="polite" data-region="lazy-load-list" data-user-id="39350" id="requests-tab-panel-6b2e1301ba0d66b2e1301ac4be7" data-section="requests" role="tabpanel" aria-labelledby="requests-tab-6b2e1301ba0d66b2e1301ac4be7">
+            <div class="onepix">
+            </div>
+            
+            <div class="hidden text-center p-2" data-region="empty-message-container">
+                Нет запросов на добавление в собеседники
+            </div>
+            <div class="hidden list-group" data-region="content-container">
+                
+            </div>
+            <div class="list-group" data-region="placeholder-container">
+                
+            </div>
+            <div class="w-100 text-center p-3 hidden" data-region="loading-icon-container">
+                <span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+            </div>
+        </div>
+                </div>
+            </div>
+        </div>        
+        <div class="view-conversation hidden h-100" aria-hidden="true" data-region="view-conversation" data-user-id="39350" data-midnight="1798131600" data-message-poll-min="10" data-message-poll-max="120" data-message-poll-after-max="300" style="overflow-y: auto; overflow-x: hidden">
+            <div class="position-relative h-100" data-region="content-container" style="overflow-y: auto; overflow-x: hidden">
+                <div class="content-message-container hidden h-100 px-2 pt-0" data-region="content-message-container" role="log" style="overflow-y: auto; overflow-x: hidden">
+                    <div class="py-3 bg-light sticky-top z-index-1 border-bottom text-center hidden" data-region="contact-request-sent-message-container">
+                        <p class="m-0">Запрос на добавление в собеседники отправлен</p>
+                        <p class="font-italic font-weight-light" data-region="text"></p>
+                    </div>
+                    <div class="hidden text-center p-3" data-region="more-messages-loading-icon-container"><span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+</div>
+                </div>
+                <div class="p-4 w-100 h-100 hidden position-absolute" data-region="confirm-dialogue-container" style="top: 0; background: rgba(0,0,0,0.3);">
+                    
+                    <div class="p-3 bg-white" data-region="confirm-dialogue" role="alert">
+                        <h3 class="h6 hidden" data-region="dialogue-header"></h3>
+                        <p class="text-muted" data-region="dialogue-text"></p>
+                        <button type="button" class="btn btn-primary btn-block hidden" data-action="confirm-block">
+                            <span data-region="dialogue-button-text">Блок</span>
+                            <span class="hidden" data-region="loading-icon-container"><span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+</span>
+                        </button>
+                        <button type="button" class="btn btn-primary btn-block hidden" data-action="confirm-unblock">
+                            <span data-region="dialogue-button-text">Разблокировать</span>
+                            <span class="hidden" data-region="loading-icon-container"><span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+</span>
+                        </button>
+                        <button type="button" class="btn btn-primary btn-block hidden" data-action="confirm-remove-contact">
+                            <span data-region="dialogue-button-text">Удалить</span>
+                            <span class="hidden" data-region="loading-icon-container"><span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+</span>
+                        </button>
+                        <button type="button" class="btn btn-primary btn-block hidden" data-action="confirm-add-contact">
+                            <span data-region="dialogue-button-text">Добавить</span>
+                            <span class="hidden" data-region="loading-icon-container"><span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+</span>
+                        </button>
+                        <button type="button" class="btn btn-primary btn-block hidden" data-action="confirm-delete-selected-messages">
+                            <span data-region="dialogue-button-text">Удалить</span>
+                            <span class="hidden" data-region="loading-icon-container"><span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+</span>
+                        </button>
+                        <button type="button" class="btn btn-primary btn-block hidden" data-action="confirm-delete-conversation">
+                            <span data-region="dialogue-button-text">Удалить</span>
+                            <span class="hidden" data-region="loading-icon-container"><span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+</span>
+                        </button>
+                        <button type="button" class="btn btn-primary btn-block hidden" data-action="request-add-contact">
+                            <span data-region="dialogue-button-text">Отправить запрос на добавление в собеседники</span>
+                            <span class="hidden" data-region="loading-icon-container"><span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+</span>
+                        </button>
+                        <button type="button" class="btn btn-primary btn-block hidden" data-action="accept-contact-request">
+                            <span data-region="dialogue-button-text">Принять и добавить в контакты</span>
+                            <span class="hidden" data-region="loading-icon-container"><span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+</span>
+                        </button>
+                        <button type="button" class="btn btn-secondary btn-block hidden" data-action="decline-contact-request">
+                            <span data-region="dialogue-button-text">Отказаться</span>
+                            <span class="hidden" data-region="loading-icon-container"><span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+</span>
+                        </button>
+                        <button type="button" class="btn btn-secondary btn-block" data-action="cancel-confirm">Отмена</button>
+                    </div>
+                </div>
+                <div class="px-2 pb-2 pt-0" data-region="content-placeholder">
+                    <div class="h-100 d-flex flex-column">
+                        <div class="px-2 pb-2 pt-0 bg-light h-100" style="overflow-y: auto">
+                            <div class="mt-4">
+                                <div class="mb-4">
+                                    <div class="mx-auto bg-white" style="height: 25px; width: 100px"></div>
+                                </div>
+                                <div class="d-flex flex-column p-2 bg-white rounded mb-2">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <div class="mr-2">
+                                            <div class="rounded-circle bg-pulse-grey" style="height: 35px; width: 35px"></div>
+                                        </div>
+                                        <div class="mr-4 w-75 bg-pulse-grey" style="height: 16px"></div>
+                                        <div class="ml-auto bg-pulse-grey" style="width: 35px; height: 16px"></div>
+                                    </div>
+                                    <div class="bg-pulse-grey w-100" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-75 mt-2" style="height: 16px"></div>
+                                </div>
+                                <div class="d-flex flex-column p-2 bg-white rounded mb-2">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <div class="mr-2">
+                                            <div class="rounded-circle bg-pulse-grey" style="height: 35px; width: 35px"></div>
+                                        </div>
+                                        <div class="mr-4 w-75 bg-pulse-grey" style="height: 16px"></div>
+                                        <div class="ml-auto bg-pulse-grey" style="width: 35px; height: 16px"></div>
+                                    </div>
+                                    <div class="bg-pulse-grey w-100" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-75 mt-2" style="height: 16px"></div>
+                                </div>
+                                <div class="d-flex flex-column p-2 bg-white rounded mb-2">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <div class="mr-2">
+                                            <div class="rounded-circle bg-pulse-grey" style="height: 35px; width: 35px"></div>
+                                        </div>
+                                        <div class="mr-4 w-75 bg-pulse-grey" style="height: 16px"></div>
+                                        <div class="ml-auto bg-pulse-grey" style="width: 35px; height: 16px"></div>
+                                    </div>
+                                    <div class="bg-pulse-grey w-100" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-75 mt-2" style="height: 16px"></div>
+                                </div>
+                            </div>                            <div class="mt-4">
+                                <div class="mb-4">
+                                    <div class="mx-auto bg-white" style="height: 25px; width: 100px"></div>
+                                </div>
+                                <div class="d-flex flex-column p-2 bg-white rounded mb-2">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <div class="mr-2">
+                                            <div class="rounded-circle bg-pulse-grey" style="height: 35px; width: 35px"></div>
+                                        </div>
+                                        <div class="mr-4 w-75 bg-pulse-grey" style="height: 16px"></div>
+                                        <div class="ml-auto bg-pulse-grey" style="width: 35px; height: 16px"></div>
+                                    </div>
+                                    <div class="bg-pulse-grey w-100" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-75 mt-2" style="height: 16px"></div>
+                                </div>
+                                <div class="d-flex flex-column p-2 bg-white rounded mb-2">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <div class="mr-2">
+                                            <div class="rounded-circle bg-pulse-grey" style="height: 35px; width: 35px"></div>
+                                        </div>
+                                        <div class="mr-4 w-75 bg-pulse-grey" style="height: 16px"></div>
+                                        <div class="ml-auto bg-pulse-grey" style="width: 35px; height: 16px"></div>
+                                    </div>
+                                    <div class="bg-pulse-grey w-100" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-75 mt-2" style="height: 16px"></div>
+                                </div>
+                                <div class="d-flex flex-column p-2 bg-white rounded mb-2">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <div class="mr-2">
+                                            <div class="rounded-circle bg-pulse-grey" style="height: 35px; width: 35px"></div>
+                                        </div>
+                                        <div class="mr-4 w-75 bg-pulse-grey" style="height: 16px"></div>
+                                        <div class="ml-auto bg-pulse-grey" style="width: 35px; height: 16px"></div>
+                                    </div>
+                                    <div class="bg-pulse-grey w-100" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-75 mt-2" style="height: 16px"></div>
+                                </div>
+                            </div>                            <div class="mt-4">
+                                <div class="mb-4">
+                                    <div class="mx-auto bg-white" style="height: 25px; width: 100px"></div>
+                                </div>
+                                <div class="d-flex flex-column p-2 bg-white rounded mb-2">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <div class="mr-2">
+                                            <div class="rounded-circle bg-pulse-grey" style="height: 35px; width: 35px"></div>
+                                        </div>
+                                        <div class="mr-4 w-75 bg-pulse-grey" style="height: 16px"></div>
+                                        <div class="ml-auto bg-pulse-grey" style="width: 35px; height: 16px"></div>
+                                    </div>
+                                    <div class="bg-pulse-grey w-100" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-75 mt-2" style="height: 16px"></div>
+                                </div>
+                                <div class="d-flex flex-column p-2 bg-white rounded mb-2">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <div class="mr-2">
+                                            <div class="rounded-circle bg-pulse-grey" style="height: 35px; width: 35px"></div>
+                                        </div>
+                                        <div class="mr-4 w-75 bg-pulse-grey" style="height: 16px"></div>
+                                        <div class="ml-auto bg-pulse-grey" style="width: 35px; height: 16px"></div>
+                                    </div>
+                                    <div class="bg-pulse-grey w-100" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-75 mt-2" style="height: 16px"></div>
+                                </div>
+                                <div class="d-flex flex-column p-2 bg-white rounded mb-2">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <div class="mr-2">
+                                            <div class="rounded-circle bg-pulse-grey" style="height: 35px; width: 35px"></div>
+                                        </div>
+                                        <div class="mr-4 w-75 bg-pulse-grey" style="height: 16px"></div>
+                                        <div class="ml-auto bg-pulse-grey" style="width: 35px; height: 16px"></div>
+                                    </div>
+                                    <div class="bg-pulse-grey w-100" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-75 mt-2" style="height: 16px"></div>
+                                </div>
+                            </div>                            <div class="mt-4">
+                                <div class="mb-4">
+                                    <div class="mx-auto bg-white" style="height: 25px; width: 100px"></div>
+                                </div>
+                                <div class="d-flex flex-column p-2 bg-white rounded mb-2">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <div class="mr-2">
+                                            <div class="rounded-circle bg-pulse-grey" style="height: 35px; width: 35px"></div>
+                                        </div>
+                                        <div class="mr-4 w-75 bg-pulse-grey" style="height: 16px"></div>
+                                        <div class="ml-auto bg-pulse-grey" style="width: 35px; height: 16px"></div>
+                                    </div>
+                                    <div class="bg-pulse-grey w-100" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-75 mt-2" style="height: 16px"></div>
+                                </div>
+                                <div class="d-flex flex-column p-2 bg-white rounded mb-2">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <div class="mr-2">
+                                            <div class="rounded-circle bg-pulse-grey" style="height: 35px; width: 35px"></div>
+                                        </div>
+                                        <div class="mr-4 w-75 bg-pulse-grey" style="height: 16px"></div>
+                                        <div class="ml-auto bg-pulse-grey" style="width: 35px; height: 16px"></div>
+                                    </div>
+                                    <div class="bg-pulse-grey w-100" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-75 mt-2" style="height: 16px"></div>
+                                </div>
+                                <div class="d-flex flex-column p-2 bg-white rounded mb-2">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <div class="mr-2">
+                                            <div class="rounded-circle bg-pulse-grey" style="height: 35px; width: 35px"></div>
+                                        </div>
+                                        <div class="mr-4 w-75 bg-pulse-grey" style="height: 16px"></div>
+                                        <div class="ml-auto bg-pulse-grey" style="width: 35px; height: 16px"></div>
+                                    </div>
+                                    <div class="bg-pulse-grey w-100" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-75 mt-2" style="height: 16px"></div>
+                                </div>
+                            </div>                            <div class="mt-4">
+                                <div class="mb-4">
+                                    <div class="mx-auto bg-white" style="height: 25px; width: 100px"></div>
+                                </div>
+                                <div class="d-flex flex-column p-2 bg-white rounded mb-2">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <div class="mr-2">
+                                            <div class="rounded-circle bg-pulse-grey" style="height: 35px; width: 35px"></div>
+                                        </div>
+                                        <div class="mr-4 w-75 bg-pulse-grey" style="height: 16px"></div>
+                                        <div class="ml-auto bg-pulse-grey" style="width: 35px; height: 16px"></div>
+                                    </div>
+                                    <div class="bg-pulse-grey w-100" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-75 mt-2" style="height: 16px"></div>
+                                </div>
+                                <div class="d-flex flex-column p-2 bg-white rounded mb-2">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <div class="mr-2">
+                                            <div class="rounded-circle bg-pulse-grey" style="height: 35px; width: 35px"></div>
+                                        </div>
+                                        <div class="mr-4 w-75 bg-pulse-grey" style="height: 16px"></div>
+                                        <div class="ml-auto bg-pulse-grey" style="width: 35px; height: 16px"></div>
+                                    </div>
+                                    <div class="bg-pulse-grey w-100" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-75 mt-2" style="height: 16px"></div>
+                                </div>
+                                <div class="d-flex flex-column p-2 bg-white rounded mb-2">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <div class="mr-2">
+                                            <div class="rounded-circle bg-pulse-grey" style="height: 35px; width: 35px"></div>
+                                        </div>
+                                        <div class="mr-4 w-75 bg-pulse-grey" style="height: 16px"></div>
+                                        <div class="ml-auto bg-pulse-grey" style="width: 35px; height: 16px"></div>
+                                    </div>
+                                    <div class="bg-pulse-grey w-100" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-100 mt-2" style="height: 16px"></div>
+                                    <div class="bg-pulse-grey w-75 mt-2" style="height: 16px"></div>
+                                </div>
+                            </div>                        </div>
+                    </div>                </div>
+            </div>
+        </div>
+        
+        <div class="hidden" aria-hidden="true" data-region="view-group-info">
+            <div class="pt-3 h-100 d-flex flex-column" data-region="group-info-content-container" style="overflow-y: auto"></div>
+        </div>        <div class="h-100 view-overview-body" aria-hidden="false" data-region="view-overview" data-user-id="39350">
+            <div id="message-drawer-view-overview-container" class="d-flex flex-column h-100" style="overflow-y: auto">
+                    
+                    <div class="accordion-group section border-0 " data-region="view-overview-favourites">
+                        <div id="view-overview-favourites-toggle" class="accordion-heading" data-region="toggle">
+                            <button class="btn btn-link w-100 text-left p-2 m-0 d-flex align-items-center overview-section-toggle collapsed" data-toggle="collapse" data-parent="#message-drawer-view-overview-container" data-target="#view-overview-favourites-target" aria-expanded="false" aria-controls="view-overview-favourites-target">
+                                <span class="collapsed-icon-container">
+                                    <i class="icon fa fa-caret-right fa-fw " aria-hidden="true"></i>
+                                </span>
+                                <span class="expanded-icon-container">
+                                    <i class="icon fa fa-caret-down fa-fw " aria-hidden="true"></i>
+                                </span>
+                                <strong>Помеченные</strong>
+                                <span class="hidden ml-1" data-region="section-total-count-container">
+                                    (<span data-region="section-total-count"></span>)
+                                </span>
+                                <span class="hidden ml-2" data-region="loading-icon-container">
+                                    <span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+                                </span>
+                                <span class="hidden badge badge-pill badge-primary ml-auto bg-primary" data-region="section-unread-count">
+                                    
+                                </span>
+                            </button>
+                        </div>
+                                            <div class=" accordion-body collapse border-bottom " style="overflow-y: auto" aria-live="polite" data-region="lazy-load-list" data-user-id="39350" id="view-overview-favourites-target" aria-labelledby="view-overview-favourites-toggle" data-parent="#message-drawer-view-overview-container">
+                        <div class="onepix">
+                        </div>
+                        
+                        <div class="hidden text-center p-2" data-region="empty-message-container">
+                                    <p class="text-muted mt-2">Нет помеченных бесед</p>
+
+                        </div>
+                        <div class="hidden list-group" data-region="content-container">
+                            
+                        </div>
+                        <div class="list-group" data-region="placeholder-container">
+                                    <div class="text-center py-2"><span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+</div>
+
+                        </div>
+                        <div class="w-100 text-center p-3 hidden" data-region="loading-icon-container">
+                            <span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+                        </div>
+                    </div>
+                    </div>
+                    
+                    <div class="accordion-group section border-0 " data-region="view-overview-group-messages">
+                        <div id="view-overview-group-messages-toggle" class="accordion-heading" data-region="toggle">
+                            <button class="btn btn-link w-100 text-left p-2 m-0 d-flex align-items-center overview-section-toggle collapsed" data-toggle="collapse" data-parent="#message-drawer-view-overview-container" data-target="#view-overview-group-messages-target" aria-expanded="false" aria-controls="view-overview-group-messages-target">
+                                <span class="collapsed-icon-container">
+                                    <i class="icon fa fa-caret-right fa-fw " aria-hidden="true"></i>
+                                </span>
+                                <span class="expanded-icon-container">
+                                    <i class="icon fa fa-caret-down fa-fw " aria-hidden="true"></i>
+                                </span>
+                                <strong>Группа</strong>
+                                <span class="hidden ml-1" data-region="section-total-count-container">
+                                    (<span data-region="section-total-count"></span>)
+                                </span>
+                                <span class="hidden ml-2" data-region="loading-icon-container">
+                                    <span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+                                </span>
+                                <span class="hidden badge badge-pill badge-primary ml-auto bg-primary" data-region="section-unread-count">
+                                    
+                                </span>
+                            </button>
+                        </div>
+                                            <div class=" accordion-body collapse border-bottom " style="overflow-y: auto" aria-live="polite" data-region="lazy-load-list" data-user-id="39350" id="view-overview-group-messages-target" aria-labelledby="view-overview-group-messages-toggle" data-parent="#message-drawer-view-overview-container">
+                        <div class="onepix">
+                        </div>
+                        
+                        <div class="hidden text-center p-2" data-region="empty-message-container">
+                                    <p class="text-muted mt-2">Нет групповых бесед</p>
+
+                        </div>
+                        <div class="hidden list-group" data-region="content-container">
+                            
+                        </div>
+                        <div class="list-group" data-region="placeholder-container">
+                                    <div class="text-center py-2"><span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+</div>
+
+                        </div>
+                        <div class="w-100 text-center p-3 hidden" data-region="loading-icon-container">
+                            <span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+                        </div>
+                    </div>
+                    </div>
+                    
+                    <div class="accordion-group section border-0 " data-region="view-overview-messages">
+                        <div id="view-overview-messages-toggle" class="accordion-heading" data-region="toggle">
+                            <button class="btn btn-link w-100 text-left p-2 m-0 d-flex align-items-center overview-section-toggle collapsed" data-toggle="collapse" data-parent="#message-drawer-view-overview-container" data-target="#view-overview-messages-target" aria-expanded="false" aria-controls="view-overview-messages-target">
+                                <span class="collapsed-icon-container">
+                                    <i class="icon fa fa-caret-right fa-fw " aria-hidden="true"></i>
+                                </span>
+                                <span class="expanded-icon-container">
+                                    <i class="icon fa fa-caret-down fa-fw " aria-hidden="true"></i>
+                                </span>
+                                <strong>Личное</strong>
+                                <span class="hidden ml-1" data-region="section-total-count-container">
+                                    (<span data-region="section-total-count"></span>)
+                                </span>
+                                <span class="hidden ml-2" data-region="loading-icon-container">
+                                    <span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+                                </span>
+                                <span class="hidden badge badge-pill badge-primary ml-auto bg-primary" data-region="section-unread-count">
+                                    
+                                </span>
+                            </button>
+                        </div>
+                                            <div class=" accordion-body collapse border-bottom " style="overflow-y: auto" aria-live="polite" data-region="lazy-load-list" data-user-id="39350" id="view-overview-messages-target" aria-labelledby="view-overview-messages-toggle" data-parent="#message-drawer-view-overview-container">
+                        <div class="onepix">
+                        </div>
+                        
+                        <div class="hidden text-center p-2" data-region="empty-message-container">
+                                    <p class="text-muted mt-2">Нет личных бесед</p>
+
+                        </div>
+                        <div class="hidden list-group" data-region="content-container">
+                            
+                        </div>
+                        <div class="list-group" data-region="placeholder-container">
+                                    <div class="text-center py-2"><span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+</div>
+
+                        </div>
+                        <div class="w-100 text-center p-3 hidden" data-region="loading-icon-container">
+                            <span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+                        </div>
+                    </div>
+                    </div>
+            </div>
+        </div>
+        
+        <div data-region="view-search" aria-hidden="true" class="h-100 hidden" data-user-id="39350" data-users-offset="0" data-messages-offset="0" style="overflow-y: auto">
+            <div class="hidden" data-region="search-results-container" style="overflow-y: auto">
+                
+                <div class="d-flex flex-column">
+                    <div class="mb-3 bg-white" data-region="all-contacts-container">
+                        <div data-region="contacts-container" class="pt-2">
+                            <h4 class="h6 px-2">Собеседники</h4>
+                            <div class="list-group" data-region="list"></div>
+                        </div>
+                        <div data-region="non-contacts-container" class="pt-2 border-top">
+                            <h4 class="h6 px-2">Собеседники отсутствуют</h4>
+                            <div class="list-group" data-region="list"></div>
+                        </div>
+                        <div class="text-right">
+                            <button class="btn btn-link text-primary" data-action="load-more-users">
+                                <span data-region="button-text">Загрузить больше</span>
+                                <span data-region="loading-icon-container" class="hidden"><span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="bg-white" data-region="messages-container">
+                        <h4 class="h6 px-2 pt-2">Сообщения</h4>
+                        <div class="list-group" data-region="list"></div>
+                        <div class="text-right">
+                            <button class="btn btn-link text-primary" data-action="load-more-messages">
+                                <span data-region="button-text">Загрузить больше</span>
+                                <span data-region="loading-icon-container" class="hidden"><span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+</span>
+                            </button>
+                        </div>
+                    </div>
+                    <p class="hidden p-3 text-center" data-region="no-results-container">Нет результатов</p>
+                </div>            </div>
+            <div class="hidden" data-region="loading-placeholder">
+                <div class="text-center pt-3 icon-size-4"><span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+</div>
+            </div>
+            <div class="p-3 text-center" data-region="empty-message-container">
+                <p>Поиск пользователей и сообщений</p>
+            </div>
+        </div>        
+        <div class="h-100 hidden bg-white" aria-hidden="true" data-region="view-settings">
+            <div class="hidden" data-region="content-container">
+                
+                <div data-region="settings" class="p-3">
+                    <h3 class="h6 font-weight-bold">Приватность</h3>
+                    <p>Вы можете ограничить круг лиц, которые могут отправлять вам сообщения</p>
+                    <div data-preference="blocknoncontacts" class="mb-3">
+                            <div class="custom-control custom-radio mb-2">
+                                <input type="radio" name="message_blocknoncontacts" class="custom-control-input" id="block-noncontacts-6b2e1301ba0d66b2e1301ac4be7-1" value="1">
+                                <label class="custom-control-label ml-2" for="block-noncontacts-6b2e1301ba0d66b2e1301ac4be7-1">
+                                    Только мои контакты
+                                </label>
+                            </div>
+                            <div class="custom-control custom-radio mb-2">
+                                <input type="radio" name="message_blocknoncontacts" class="custom-control-input" id="block-noncontacts-6b2e1301ba0d66b2e1301ac4be7-0" value="0">
+                                <label class="custom-control-label ml-2" for="block-noncontacts-6b2e1301ba0d66b2e1301ac4be7-0">
+                                    Мои собеседники и любой в моих курсах
+                                </label>
+                            </div>
+                            <div class="custom-control custom-radio mb-2">
+                                <input type="radio" name="message_blocknoncontacts" class="custom-control-input" id="block-noncontacts-6b2e1301ba0d66b2e1301ac4be7-2" value="2">
+                                <label class="custom-control-label ml-2" for="block-noncontacts-6b2e1301ba0d66b2e1301ac4be7-2">
+                                    Любой на сайте
+                                </label>
+                            </div>
+                    </div>
+                
+                    <div class="hidden" data-region="notification-preference-container">
+                        <h3 class="mb-2 mt-4 h6 font-weight-bold">Настройки уведомлений</h3>
+                    </div>
+                
+                    <h3 class="mb-2 mt-4 h6 font-weight-bold">Основные</h3>
+                    <div data-preference="entertosend">
+                        <span class="switch">
+                            <input type="checkbox" id="enter-to-send-6b2e1301ba0d66b2e1301ac4be7">
+                            <label for="enter-to-send-6b2e1301ba0d66b2e1301ac4be7">
+                                Использовать Enter для отправки
+                            </label>
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div data-region="placeholder-container">
+                
+                <div class="d-flex flex-column p-3">
+                    <div class="w-25 bg-pulse-grey h6" style="height: 18px"></div>
+                    <div class="w-75 bg-pulse-grey mb-4" style="height: 18px"></div>
+                    <div class="mb-3">
+                        <div class="w-100 d-flex mb-3">
+                            <div class="bg-pulse-grey rounded-circle" style="width: 18px; height: 18px"></div>
+                            <div class="bg-pulse-grey w-50 ml-2" style="height: 18px"></div>
+                        </div>
+                        <div class="w-100 d-flex mb-3">
+                            <div class="bg-pulse-grey rounded-circle" style="width: 18px; height: 18px"></div>
+                            <div class="bg-pulse-grey w-50 ml-2" style="height: 18px"></div>
+                        </div>
+                        <div class="w-100 d-flex mb-3">
+                            <div class="bg-pulse-grey rounded-circle" style="width: 18px; height: 18px"></div>
+                            <div class="bg-pulse-grey w-50 ml-2" style="height: 18px"></div>
+                        </div>
+                    </div>
+                    <div class="w-50 bg-pulse-grey h6 mb-3 mt-2" style="height: 18px"></div>
+                    <div class="mb-4">
+                        <div class="w-100 d-flex mb-2 align-items-center">
+                            <div class="bg-pulse-grey w-25" style="width: 18px; height: 27px"></div>
+                            <div class="bg-pulse-grey w-25 ml-2" style="height: 18px"></div>
+                        </div>
+                        <div class="w-100 d-flex mb-2 align-items-center">
+                            <div class="bg-pulse-grey w-25" style="width: 18px; height: 27px"></div>
+                            <div class="bg-pulse-grey w-25 ml-2" style="height: 18px"></div>
+                        </div>
+                    </div>
+                    <div class="w-25 bg-pulse-grey h6 mb-3 mt-2" style="height: 18px"></div>
+                    <div class="mb-3">
+                        <div class="w-100 d-flex mb-2 align-items-center">
+                            <div class="bg-pulse-grey w-25" style="width: 18px; height: 27px"></div>
+                            <div class="bg-pulse-grey w-50 ml-2" style="height: 18px"></div>
+                        </div>
+                    </div>
+                </div>            </div>
+        </div>    </div>
+    <div class="footer-container position-relative modal-footer" data-region="footer-container">
+        
+        <div class="hidden border-top bg-white position-relative" aria-hidden="true" data-region="view-conversation" data-enter-to-send="0">
+            <div class="hidden p-2" data-region="content-messages-footer-container">
+                
+                <div class="d-flex mt-1">
+                    <textarea dir="auto" data-region="send-message-txt" class="form-control bg-light m-0 flex-grow" rows="3" data-auto-rows="" data-min-rows="3" data-max-rows="5" role="textbox" aria-label="Напишите сообщение..." placeholder="Напишите сообщение..." style="resize: none"></textarea>
+                    <button class="btn btn-link btn-icon icon-size-3 ml-1 mt-auto" aria-label="Отправить сообщение" data-action="send-message">
+                        <span data-region="send-icon-container"><i class="icon fa fa-paper-plane fa-fw " aria-hidden="true"></i></span>
+                        <span class="hidden" data-region="loading-icon-container"><span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+</span>
+                    </button>
+                </div>
+            </div>
+            <div class="hidden p-2" data-region="content-messages-footer-edit-mode-container">
+                
+                <div class="d-flex p-3">
+                    <button class="btn btn-link btn-icon my-1 icon-size-4 ml-auto" data-action="delete-selected-messages" data-toggle="tooltip" data-placement="top" title="Удалить выбранные сообщения">
+                        <span data-region="icon-container"><i class="icon fa fa-trash fa-fw " aria-hidden="true"></i></span>
+                        <span class="hidden" data-region="loading-icon-container"><span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+</span>
+                        <span class="sr-only">Удалить выбранные сообщения</span>
+                    </button>
+                </div>
+            </div>
+            <div class="hidden bg-secondary p-3" data-region="content-messages-footer-require-contact-container">
+                
+                <div class="p-3 bg-white">
+                    <p data-region="title"></p>
+                    <p class="text-muted" data-region="text"></p>
+                    <button type="button" class="btn btn-primary btn-block" data-action="request-add-contact">
+                        <span data-region="dialogue-button-text">Отправить запрос на добавление в собеседники</span>
+                        <span class="hidden" data-region="loading-icon-container"><span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+</span>
+                    </button>
+                </div>
+            </div>
+            <div class="hidden bg-secondary p-3" data-region="content-messages-footer-require-unblock-container">
+                
+                <div class="p-3 bg-white">
+                    <p class="text-muted" data-region="text">Вы заблокировали этого пользователя</p>
+                    <button type="button" class="btn btn-primary btn-block" data-action="request-unblock">
+                        <span data-region="dialogue-button-text">Разблокировать пользователя</span>
+                        <span class="hidden" data-region="loading-icon-container"><span class="loading-icon icon-no-margin"><i class="icon fa fa-circle-o-notch fa-spin fa-fw " title="Загрузка" aria-label="Загрузка"></i></span>
+</span>
+                    </button>
+                </div>
+            </div>
+            <div class="hidden bg-secondary p-3" data-region="content-messages-footer-unable-to-message">
+                
+                <div class="p-3 bg-white">
+                    <p class="text-muted" data-region="text">Вы не можете отправить сообщение этому пользователю</p>
+                </div>
+            </div>
+            <div class="p-2" data-region="placeholder-container">
+                <div class="d-flex">
+                    <div class="bg-pulse-grey w-100" style="height: 80px"></div>
+                    <div class="mx-2 mb-2 align-self-end bg-pulse-grey" style="height: 20px; width: 20px"></div>
+                </div>            </div>
+            <div class="hidden position-absolute" data-region="confirm-dialogue-container" style="top: -1px; bottom: 0; right: 0; left: 0; background: rgba(0,0,0,0.3);"></div>
+        </div>    </div>
+</div>
+<div id="message-drawer-backdrop" class="modal-backdrop fade in hidden"></div></div>
+
+    <footer role="contentinfo" id="page-footer" style="position: relative; top: 0.287402px; left: 0px;">
+        <div class="container-fluid">
+                        <div class="row-fluid footerblocks">
+                <div class="footerblock span4">
+                                    </div>
+                <div class="footerblock span4">
+                                    </div>
+                <div class="footerblock span4">
+                                    </div>
+            </div>
+            <div class="row-fluid">
+                <div class="tool_usertours-resettourcontainer span12"></div>
+            </div>
+            <div class="footerlinks row-fluid">
+                <hr>
+                <span class="helplink"></span>
+                                    <span class="copy">©2026 АлтГПУ</span>
+                                            </div>
+            <div class="footerperformance row-fluid">
+                <div class="tool_dataprivacy"><a href="https://moodle.altspu.ru/admin/tool/dataprivacy/summary.php">Сводка хранения данных</a></div>            </div>
+        </div>
+    </footer>
+    <a href="#top" class="back-to-top" aria-label="К началу">
+        <span aria-hidden="true" class="fa fa-angle-up "></span></a>
+<script type="text/javascript">
+//<![CDATA[
+var require = {
+    baseUrl : 'https://moodle.altspu.ru/lib/requirejs.php/1617680230/',
+    // We only support AMD modules with an explicit define() statement.
+    enforceDefine: true,
+    skipDataMain: true,
+    waitSeconds : 0,
+
+    paths: {
+        jquery: 'https://moodle.altspu.ru/lib/javascript.php/1617680230/lib/jquery/jquery-3.2.1.min',
+        jqueryui: 'https://moodle.altspu.ru/lib/javascript.php/1617680230/lib/jquery/ui-1.12.1/jquery-ui.min',
+        jqueryprivate: 'https://moodle.altspu.ru/lib/javascript.php/1617680230/lib/requirejs/jquery-private'
+    },
+
+    // Custom jquery config map.
+    map: {
+      // '*' means all modules will get 'jqueryprivate'
+      // for their 'jquery' dependency.
+      '*': { jquery: 'jqueryprivate' },
+      // Stub module for 'process'. This is a workaround for a bug in MathJax (see MDL-60458).
+      '*': { process: 'core/first' },
+
+      // 'jquery-private' wants the real jQuery module
+      // though. If this line was not here, there would
+      // be an unresolvable cyclic dependency.
+      jqueryprivate: { jquery: 'jquery' }
+    }
+};
+
+//]]>
+</script>
+<script type="text/javascript" src="https://moodle.altspu.ru/lib/javascript.php/1617680230/lib/requirejs/require.min.js"></script>
+<script type="text/javascript">
+//<![CDATA[
+M.util.js_pending("core/first");require(['core/first'], function() {
+;
+require(["media_videojs/loader"], function(loader) {
+    loader.setUp(function(videojs) {
+        videojs.options.flash.swf = "https://moodle.altspu.ru/media/player/videojs/videojs/video-js.swf";
+videojs.addLanguage("ru",{
+ "Play": "Воспроизвести",
+ "Pause": "Приостановить",
+ "Current Time": "Текущее время",
+ "Duration Time": "Продолжительность",
+ "Remaining Time": "Оставшееся время",
+ "Stream Type": "Тип потока",
+ "LIVE": "ОНЛАЙН",
+ "Loaded": "Загрузка",
+ "Progress": "Прогресс",
+ "Fullscreen": "Полноэкранный режим",
+ "Non-Fullscreen": "Неполноэкранный режим",
+ "Mute": "Без звука",
+ "Unmute": "Со звуком",
+ "Playback Rate": "Скорость воспроизведения",
+ "Subtitles": "Субтитры",
+ "subtitles off": "Субтитры выкл.",
+ "Captions": "Подписи",
+ "captions off": "Подписи выкл.",
+ "Chapters": "Главы",
+ "Close Modal Dialog": "Закрыть модальное окно",
+ "Descriptions": "Описания",
+ "descriptions off": "описания выкл.",
+ "Audio Track": "Звуковая дорожка",
+ "You aborted the media playback": "Вы прервали воспроизведение видео",
+ "A network error caused the media download to fail part-way.": "Ошибка сети вызвала сбой во время загрузки видео.",
+ "The media could not be loaded, either because the server or network failed or because the format is not supported.": "Невозможно загрузить видео из-за сетевого или серверного сбоя либо формат не поддерживается.",
+ "The media playback was aborted due to a corruption problem or because the media used features your browser did not support.": "Воспроизведение видео было приостановлено из-за повреждения либо в связи с тем, что видео использует функции, неподдерживаемые вашим браузером.",
+ "No compatible source was found for this media.": "Совместимые источники для этого видео отсутствуют.",
+ "The media is encrypted and we do not have the keys to decrypt it.": "Видео в зашифрованном виде, и у нас нет ключей для расшифровки.",
+ "Play Video": "Воспроизвести видео",
+ "Close": "Закрыть",
+ "Modal Window": "Модальное окно",
+ "This is a modal window": "Это модальное окно.",
+ "This modal can be closed by pressing the Escape key or activating the close button.": "Модальное окно можно закрыть нажав Esc или кнопку закрытия окна.",
+ ", opens captions settings dialog": ", откроется диалог настройки подписей",
+ ", opens subtitles settings dialog": ", откроется диалог настройки субтитров",
+ ", opens descriptions settings dialog": ", откроется диалог настройки описаний",
+ ", selected": ", выбрано"
+});
+
+    });
+});;
+M.util.js_pending('theme_essential/header');
+require(['theme_essential/header'], function(amd) {
+    amd.init();
+    M.util.js_complete('theme_essential/header');
+});;
+M.util.js_pending('theme_essential/footer');
+require(['theme_essential/footer'], function(amd) {
+    amd.init();
+    M.util.js_complete('theme_essential/footer');
+});;
+M.util.js_pending('theme_essential/navbar');
+require(['theme_essential/navbar'], function(amd) {
+    amd.init({"oldnavbar":false});
+    M.util.js_complete('theme_essential/navbar');
+});;
+M.util.js_pending('theme_essential/jBreadCrumb');
+require(['theme_essential/jBreadCrumb'], function(amd) {
+    amd.init();
+    M.util.js_complete('theme_essential/jBreadCrumb');
+});;
+M.util.js_pending('theme_essential/fitvids');
+require(['theme_essential/fitvids'], function(amd) {
+    amd.init();
+    M.util.js_complete('theme_essential/fitvids');
+});;
+
+require(['core/yui'], function(Y) {
+    M.util.init_skiplink(Y);
+});
+;
+
+require(
+[
+    'jquery',
+    'core_message/message_popover'
+],
+function(
+    $,
+    Popover
+) {
+    var toggle = $('#message-drawer-toggle-6b2e1301ae8706b2e1301ac4be4');
+    Popover.init(toggle);
+
+    $(document).ready(function() {
+        var backdrop = $('#message-drawer-backdrop');
+        var navbar = $('#essentialnavbar');
+        var root = $('.essential-message-drawer');
+        var checkState = function() {
+            if (root.hasClass('hidden')) {
+                backdrop.addClass('hidden');
+                navbar.removeClass('modal-layer');
+            } else {
+                backdrop.removeClass('hidden');
+                navbar.addClass('modal-layer');
+            }
+        };
+
+        toggle.click(function() {
+            checkState();
+        });
+    });
+});
+;
+
+require(['jquery', 'message_popup/notification_popover_controller'], function($, controller) {
+    var container = $('#nav-notification-popover-container');
+    var controller = new controller(container);
+    controller.registerEventListeners();
+    controller.registerListNavigationEventListeners();
+});
+;
+
+        require(['jquery'], function($) {
+            $('#jump-to-activity').change(function() {
+                if (!$(this).val()) {
+                    return false;
+                }
+                $('#url_select_f6b2e1301ac4be6').submit();
+            });
+        });
+    ;
+
+require(
+[
+    'jquery',
+    'core_message/message_drawer',
+    'core_message/message_popover'
+],
+function(
+    $,
+    MessageDrawer,
+    Popover
+) {
+
+    var root = $('#message-drawer-6b2e1301ba0d66b2e1301ac4be7');
+    MessageDrawer.init(root);
+
+    var toggle = $('#message-drawer-close-6b2e1301ba0d66b2e1301ac4be7');
+    Popover.init(toggle);
+
+    $(document).ready(function() {
+        var backdrop = $('#message-drawer-backdrop');
+        var navbar = $('#essentialnavbar');
+        var checkState = function() {
+            if (root.hasClass('hidden')) {
+                backdrop.addClass('hidden');
+                navbar.removeClass('modal-layer');
+            } else {
+                backdrop.removeClass('hidden');
+                navbar.addClass('modal-layer');
+            }
+        };
+
+        toggle.click(function() {
+            checkState();
+        });
+    });
+
+});
+;
+M.util.js_pending('core/log');
+require(['core/log'], function(amd) {
+    amd.setConfig({"level":"warn"});
+    M.util.js_complete('core/log');
+});;
+M.util.js_pending('core/page_global');
+require(['core/page_global'], function(amd) {
+    amd.init();
+    M.util.js_complete('core/page_global');
+});M.util.js_complete("core/first");
+});
+//]]>
+</script>
+<script type="text/javascript">
+//<![CDATA[
+M.yui.add_module({"core_question_engine":{"name":"core_question_engine","fullpath":"https:\/\/moodle.altspu.ru\/lib\/javascript.php\/1617680230\/question\/qengine.js","requires":["node","event"]},"mod_quiz":{"name":"mod_quiz","fullpath":"https:\/\/moodle.altspu.ru\/lib\/javascript.php\/1617680230\/mod\/quiz\/module.js","requires":["base","dom","event-delegate","event-key","core_question_engine","moodle-core-formchangechecker"]}});
+
+//]]>
+</script>
+<script type="text/javascript" src="https://moodle.altspu.ru/theme/javascript.php/essential/1786336148/footer"></script>
+<script type="text/javascript">
+//<![CDATA[
+M.str = {"moodle":{"lastmodified":"\u041f\u043e\u0441\u043b\u0435\u0434\u043d\u0435\u0435 \u0438\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u0435","name":"\u0418\u043c\u044f","error":"\u041e\u0448\u0438\u0431\u043a\u0430","info":"\u0418\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u044f","yes":"\u0414\u0430","no":"\u041d\u0435\u0442","ok":"OK","cancel":"\u041e\u0442\u043c\u0435\u043d\u0430","changesmadereallygoaway":"\u0412\u044b \u0432\u043d\u0435\u0441\u043b\u0438 \u0438\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u044f. \u0412\u044b \u0443\u0432\u0435\u0440\u0435\u043d\u044b, \u0447\u0442\u043e \u0445\u043e\u0442\u0438\u0442\u0435 \u0443\u0439\u0442\u0438 \u0438 \u043f\u043e\u0442\u0435\u0440\u044f\u0442\u044c \u0438\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u044f?","morehelp":"\u041f\u043e\u0434\u0440\u043e\u0431\u043d\u0435\u0435","loadinghelp":"\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0430 ...","confirm":"\u041f\u043e\u0434\u0442\u0432\u0435\u0440\u0434\u0438\u0442\u044c","areyousure":"\u0412\u044b \u0443\u0432\u0435\u0440\u0435\u043d\u044b?","closebuttontitle":"\u0417\u0430\u043a\u0440\u044b\u0442\u044c","unknownerror":"\u041d\u0435\u0438\u0437\u0432\u0435\u0441\u0442\u043d\u0430\u044f \u043e\u0448\u0438\u0431\u043a\u0430"},"repository":{"type":"\u0422\u0438\u043f","size":"\u0420\u0430\u0437\u043c\u0435\u0440","invalidjson":"\u041d\u0435\u0432\u0435\u0440\u043d\u0430\u044f \u0441\u0442\u0440\u043e\u043a\u0430 JSON","nofilesattached":"\u041d\u0435 \u043f\u0440\u0438\u043a\u0440\u0435\u043f\u043b\u0435\u043d \u043d\u0438 \u043e\u0434\u0438\u043d \u0444\u0430\u0439\u043b","filepicker":"\u0412\u044b\u0431\u043e\u0440 \u0444\u0430\u0439\u043b\u0430","logout":"\u0412\u044b\u0445\u043e\u0434","nofilesavailable":"\u041d\u0435\u0442 \u043d\u0438 \u043e\u0434\u043d\u043e\u0433\u043e \u0444\u0430\u0439\u043b\u0430","norepositoriesavailable":"\u041a \u0441\u043e\u0436\u0430\u043b\u0435\u043d\u0438\u044e, \u043d\u0438 \u043e\u0434\u043d\u043e \u0438\u0437 \u0412\u0430\u0448\u0438\u0445 \u0442\u0435\u043a\u0443\u0449\u0438\u0445 \u0445\u0440\u0430\u043d\u0438\u043b\u0438\u0449 \u0444\u0430\u0439\u043b\u043e\u0432 \u043d\u0435 \u043c\u043e\u0436\u0435\u0442 \u0432\u0435\u0440\u043d\u0443\u0442\u044c \u0444\u0430\u0439\u043b\u044b \u0432 \u0437\u0430\u043f\u0440\u0430\u0448\u0438\u0432\u0430\u0435\u043c\u043e\u043c \u0444\u043e\u0440\u043c\u0430\u0442\u0435.","fileexistsdialogheader":"\u0424\u0430\u0439\u043b \u0441\u043e\u0437\u0434\u0430\u043d","fileexistsdialog_editor":"\u0424\u0430\u0439\u043b \u0441 \u044d\u0442\u0438\u043c \u0438\u043c\u0435\u043d\u0435\u043c \u0443\u0436\u0435 \u0431\u044b\u043b \u043f\u0440\u0438\u043a\u0440\u0435\u043f\u043b\u0435\u043d \u043a \u0440\u0435\u0434\u0430\u043a\u0442\u0438\u0440\u0443\u0435\u043c\u043e\u043c\u0443 \u0442\u0435\u043a\u0441\u0442\u0443","fileexistsdialog_filemanager":"\u0424\u0430\u0439\u043b \u0441 \u044d\u0442\u0438\u043c \u0438\u043c\u0435\u043d\u0435\u043c \u0443\u0436\u0435 \u0431\u044b\u043b \u043f\u0440\u0438\u043a\u0440\u0435\u043f\u043b\u0435\u043d","renameto":"\u041f\u0435\u0440\u0435\u0438\u043c\u0435\u043d\u043e\u0432\u0430\u0442\u044c \u0432 \u00ab{$a}\u00bb","referencesexist":"\u0415\u0441\u0442\u044c \u043f\u0441\u0435\u0432\u0434\u043e\u043d\u0438\u043c\u044b\/\u044f\u0440\u043b\u044b\u043a\u0438 \u0444\u0430\u0439\u043b\u043e\u0432 ({$a}), \u043a\u043e\u0442\u043e\u0440\u044b\u0435 \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u044e\u0442 \u044d\u0442\u043e\u0442 \u0444\u0430\u0439\u043b \u0432 \u043a\u0430\u0447\u0435\u0441\u0442\u0432\u0435 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0430","select":"\u0412\u044b\u0431\u0440\u0430\u0442\u044c"},"admin":{"confirmdeletecomments":"\u0412\u044b \u0443\u0432\u0435\u0440\u0435\u043d\u044b \u0432 \u0442\u043e\u043c, \u0447\u0442\u043e \u0441\u043e\u0431\u0438\u0440\u0430\u0435\u0442\u0435\u0441\u044c \u0443\u0434\u0430\u043b\u0438\u0442\u044c \u043a\u043e\u043c\u043c\u0435\u043d\u0442\u0430\u0440\u0438\u0438?","confirmation":"\u041f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u0438\u0435"},"question":{"flagged":"\u041e\u0442\u043c\u0435\u0447\u0435\u043d\u043e"},"quiz":{"functiondisabledbysecuremode":"\u0412 \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0435\u0435 \u0432\u0440\u0435\u043c\u044f \u044d\u0442\u0430 \u0444\u0443\u043d\u043a\u0446\u0438\u044f \u043e\u0442\u043a\u043b\u044e\u0447\u0435\u043d\u0430","startattempt":"\u041d\u0430\u0447\u0430\u0442\u044c \u043f\u043e\u043f\u044b\u0442\u043a\u0443","timesup":"\u0412\u0440\u0435\u043c\u044f \u0437\u0430\u043a\u043e\u043d\u0447\u0438\u043b\u043e\u0441\u044c!"}};
+//]]>
+</script>
+<script type="text/javascript">
+//<![CDATA[
+(function() {Y.use("moodle-filter_glossary-autolinker",function() {M.filter_glossary.init_filter_autolinking({"courseid":0});
+});
+Y.use("moodle-filter_mathjaxloader-loader",function() {M.filter_mathjaxloader.configure({"mathjaxconfig":"\nMathJax.Hub.Config({\n    config: [\"Accessible.js\", \"Safe.js\"],\n    errorSettings: { message: [\"!\"] },\n    skipStartupTypeset: true,\n    messageStyle: \"none\"\n});\n","lang":"ru"});
+});
+ M.util.js_pending('random6b2e1301ac4be1'); Y.use('core_question_flags', function(Y) { M.core_question_flags.init(Y, "https:\/\/moodle.altspu.ru\/question\/toggleflag.php", [{"src":"https:\/\/moodle.altspu.ru\/theme\/image.php\/essential\/core\/1786336148\/i\/unflagged","title":"\u041e\u0442\u043c\u0435\u0442\u0438\u0442\u044c \u044d\u0442\u043e\u0442 \u0432\u043e\u043f\u0440\u043e\u0441 \u0444\u043b\u0430\u0436\u043a\u043e\u043c, \u0447\u0442\u043e\u0431\u044b \u043d\u0435 \u0437\u0430\u0431\u044b\u0442\u044c \u043e \u043d\u0451\u043c","alt":"\u041d\u0435 \u043e\u0442\u043c\u0435\u0447\u0435\u043d\u043e"},{"src":"https:\/\/moodle.altspu.ru\/theme\/image.php\/essential\/core\/1786336148\/i\/flagged","title":"\u0421\u043d\u044f\u0442\u044c \u0444\u043b\u0430\u0436\u043e\u043a","alt":"\u041e\u0442\u043c\u0435\u0447\u0435\u043d\u043e"}], ["\u041e\u0442\u043c\u0435\u0442\u0438\u0442\u044c \u0432\u043e\u043f\u0440\u043e\u0441","\u0421\u043d\u044f\u0442\u044c \u0444\u043b\u0430\u0436\u043e\u043a"]);  M.util.js_complete('random6b2e1301ac4be1'); });
+ M.util.js_pending('random6b2e1301ac4be2'); Y.use('mod_quiz', function(Y) { M.mod_quiz.nav.init(Y);  M.util.js_complete('random6b2e1301ac4be2'); });
+M.util.help_popups.setup(Y);
+Y.use("moodle-core-popuphelp",function() {M.core.init_popuphelp();
+});
+ M.util.js_pending('random6b2e1301ac4be8'); Y.use('mod_quiz', function(Y) { M.mod_quiz.init_review_form(Y);  M.util.js_complete('random6b2e1301ac4be8'); });
+ M.util.js_pending('random6b2e1301ac4be9'); Y.on('domready', function() { M.util.js_complete("init");  M.util.js_complete('random6b2e1301ac4be9'); });
+})();
+//]]>
+</script>
+
+
+<script type="text/javascript" async="" src="https://top-fwz1.mail.ru/js/dyn-goal-config.js?ids=3488501"></script></body></html>
